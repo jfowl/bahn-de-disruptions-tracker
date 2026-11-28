@@ -173,6 +173,84 @@
       "magnoliaPath": "/aktuell/fernverkehr-ag/impairment_technical_problem_railway_section27"
     },
     {
+      "id": "78ddb4f3-fe54-4940-b19f-de52b54c49aa",
+      "disruptionId": "c0be7a47-5178-4969-a0cc-210fce16f33b",
+      "author": "REGIO_NORD",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Einschränkungen auf der Strecke"
+      },
+      "headline": "Beeinträchtigungen der Linie RE 5 zwischen Cuxhaven und Hamburg Hbf",
+      "summary": "Wegen eines Personalausfalls im Stellwerk ist der Zugverkehr zwischen Cuxhaven und Hamburg Hbf in beide Richtungen am 29.11.2026 bis voraussichtlich mittags beeinträchtigt\n",
+      "text": "<p><strong>Betroffene Linie:&nbsp;</strong></p><ul><li>RE 5 (Cuxhaven – Hamburg Hbf): Die Züge pendeln zwischen Cuxhaven und Cadenberge sowie zwischen Stade und Hamburg Hbf.</li></ul><p>Ein Ersatzverkehr mit Bussen zwischen Cadenberge und Stade ist eingerichtet.</p><p>Bitte rechnen Sie mit einer Reisezeitverlängerung von bis zu 45 Minuten.&nbsp;</p><p>Informationen zu der örtlichen Lage der jeweiligen Ersatzhaltestellen finden Sie unter db.info.&nbsp;</p><p>Bitte informieren Sie sich weiterhin unmittelbar vor Reiseantritt über Ihre Reiseverbindung in der Reiseauskunft unter bahn.de, in der App DB Navigator oder beim regionalen Kundendialog unter 0511 45901645.</p><p>Bei Verspätungen und Zugausfällen informieren Sie sich bitte über Ihre gesetzlichen Ansprüche auf bahn.de/fahrgastrechte.&nbsp;&nbsp;</p><p>Bei entstehenden Reisezeitverlängerungen bedanken wir uns für Ihre Geduld.&nbsp;</p>",
+      "durationBegin": "28.11.2026",
+      "durationEnd": "29.11.2026",
+      "mapHref": "https://karte.bahn.de/detail/c0be7a47-5178-4969-a0cc-210fce16f33b",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-11-28/8b3f3695-79aa-4a43-b055-4d6d92f6d40ast%25C3%25B6rungskarte_20261128-122836.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-11-28/8b3f3695-79aa-4a43-b055-4d6d92f6d40ast%25C3%25B6rungskarte_20261128-122836.png",
+          "info": "",
+          "alt": "Störungskarte 28.11.2026 12:28:36",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.bahn.de/service/mobile/db-navigator",
+          "label": "App DB Navigator",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://www.bahn.de/service/buchung/fahrgastrechte",
+          "label": "bahn.de/fahrgastrechte",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://regional.bahn.de/regionen/niedersachsen-bremen/services/ran_kontakt",
+          "label": "Regionaler Kundendialog Niedersachsen und Bremen",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "http://bahn.de",
+          "label": "bahn.de",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://db.info/",
+          "label": "Lageplan des Ersatzverkehrs",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "HH",
+        "SH",
+        "NI"
+      ],
+      "lines": [
+        {
+          "name": "RE 5",
+          "filterName": "RE 5",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "28.11.2026 13:32",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/78ddb4f3-fe54-4940-b19f-de52b54c49aa",
+      "magnoliaPath": "/aktuell/nord/impairment_technical_problem_railway_section2"
+    },
+    {
       "id": "aefbb769-b362-48fe-b564-e4a16171add4",
       "disruptionId": "b1d01f02-2f73-439e-a57e-3f59f9e4d4e6",
       "author": "REGIO_SUEDOST",
@@ -338,8 +416,8 @@
         "category": "other_cause",
         "label": "Sonstiges"
       },
-      "headline": "Streckensperrung zwischen Pinnow(Uckermark) und Schwedt(Oder)",
-      "summary": "Ausfall aller Züge der RE3 zwischen Pinnow(Uckermark) und Schwedt(Oder) aufgrund einer Streckensperrung bis vsl. 29. November 2026. Nutzen Sie den Ersatzverkehr mit Bus oder andere öffentliche Verkehrsmittel.",
+      "headline": "Streckensperrung zwischen Pinnow(Uckermark) und Schwedt(Oder) am 28.11. und am 29.11. zwischen Angermünde und Schwedt(Oder)",
+      "summary": "Ausfall aller Züge der RE3 zwischen Pinnow(Uckermark) und Schwedt(Oder) bis Tagesende. Am 29.11. Ausfall zwischen Angermünde und Schwedt(Oder). Grund: Streckensperrung. Nutzen Sie den Ersatzverkehr oder andere öffentliche Verkehrsmittel.",
       "text": "<p></p>",
       "durationBegin": "28.11.2026",
       "durationEnd": "29.11.2026",
@@ -373,7 +451,7 @@
           "property": "REGIONAL"
         }
       ],
-      "lastModified": "28.11.2026 08:20",
+      "lastModified": "28.11.2026 17:13",
       "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
@@ -1839,51 +1917,6 @@
       "magnoliaPath": "/aktuell/mitte/massive_impairment_technical_problem_railway_section1"
     },
     {
-      "id": "54350598-39f1-4540-8efe-6ba7deaa9a84",
-      "disruptionId": "03dcbf2c-dc5e-4dba-adc4-37cd3a0bc4bc",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an einem Signal"
-      },
-      "headline": "S 2 Erding: Reparatur an einem Signal",
-      "summary": "Es kommt zu Verspätungen bis zu 20 Minuten und Teilausfällen.",
-      "text": "<p>Der Grund dafür ist eine Reparatur an einem Signal.</p>",
-      "durationBegin": "28.11.2026",
-      "durationEnd": "28.11.2026",
-      "mapHref": "https://karte.bahn.de/detail/03dcbf2c-dc5e-4dba-adc4-37cd3a0bc4bc",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-11-28/4e9bc852-b9b4-4f7e-9852-17173faa0626st%25C3%25B6rungskarte_20261128-091819.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-11-28/4e9bc852-b9b4-4f7e-9852-17173faa0626st%25C3%25B6rungskarte_20261128-091819.png",
-          "info": "",
-          "alt": "Störungskarte 28.11.2026 09:18:19",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "S 2",
-          "filterName": "S 2 München",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "28.11.2026 09:19",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/54350598-39f1-4540-8efe-6ba7deaa9a84",
-      "magnoliaPath": "/aktuell/bayern/impairment_technical_problem_railway_section15"
-    },
-    {
       "id": "af81edc9-c7be-452f-9b0e-c4543324059c",
       "disruptionId": "8c9e264a-d037-4a24-a0e3-f5a4173bafe6",
       "author": "REGIO_SUEDOST",
@@ -2630,71 +2663,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/3bbca3f7-c782-46fb-849f-b859a88cc0a5",
       "magnoliaPath": "/aktuell/bayern/modified_service_construction1"
-    },
-    {
-      "id": "09e81947-1e80-48d8-aa60-90da6f703438",
-      "disruptionId": "4ecf3ad4-253e-475e-8c10-228c3b3c7da5",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "🚧 Baustelleninformation S2 Dachau Bahnhof - Petershausen: Verlängerung der Baustelle bis 07.12.26",
-      "summary": "Leider verlängern sich die Bauarbeiten der DB InfraGO zwischen Dachau und Petershausen (ursprünglich 23. November 2026, 4 Uhr, bis 28. November 2026, 4 Uhr) voraussichtlich bis einschließlich 07. Dezember 2026, 3 Uhr. ",
-      "text": "<p>Der Grund sind die niedrigen Temperaturen mit Frost, die einige notwendige Arbeitsschritte verzögern. Nach aktuellem Stand können die S-Bahnen ab Betriebsbeginn am Montag, 7. Dezember, wieder regulär verkehren.&nbsp;&nbsp;</p><p></p><p><strong>Hinweis:</strong></p><p>Beachten Sie die weiteren Bauarbeiten zwischen Laim/Moosach und Allach/Dachau durchgehend vom 29. November 2026 bis 07. Dezember 2026❗</p><p>Wir bedauern die Einschränkungen und bitten um Entschuldigung.</p><p>Weitere Informationen finden Sie auf unserer Baustellenseite, siehe Link.</p>",
-      "durationBegin": "28.11.2026",
-      "durationEnd": "07.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/4ecf3ad4-253e-475e-8c10-228c3b3c7da5",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-11-26/8812f024-7160-4092-b9fa-483885a46ed2st%25C3%25B6rungskarte_20261126-174623.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-11-26/8812f024-7160-4092-b9fa-483885a46ed2st%25C3%25B6rungskarte_20261126-174623.png",
-          "info": "",
-          "alt": "Störungskarte 26.11.2026 17:46:23",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-11-26/bf36c608-48c0-40a0-ab83-ccba7298156cFahrplan%2BEV%2BDachau%2BBahnhof%2B-%2BPetershausen%2B28.11.-7.12.2026%2B%25282%2529.pdf",
-          "label": "Fahrplan EV Dachau Bahnhof - Petershausen 28.11.-7.12.2026 (2).pdf",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-11-26/2581b6e7-e870-43c5-bbae-895f9df7388bFahrplan%2BEV%2BDachau%2BBahnhof%2B-%2BPertershausen%2B23.11.-28.11.2026.pdf",
-          "label": "Fahrplan EV Dachau Bahnhof - Pertershausen 23.11.-28.11.2026.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [
-        {
-          "href": "https://www.s-bahn-muenchen.de/de/fahren/baustellen/s2",
-          "label": "Weitere Informationen",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "S 2",
-          "filterName": "S 2 München",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "26.11.2026 21:05",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/09e81947-1e80-48d8-aa60-90da6f703438",
-      "magnoliaPath": "/aktuell/bayern/additional_service_construction"
     },
     {
       "id": "52a20e8d-2339-4415-9769-5ebc18e1a22f",
