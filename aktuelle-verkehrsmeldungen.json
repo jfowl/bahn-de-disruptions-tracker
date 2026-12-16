@@ -312,6 +312,43 @@
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
     },
     {
+      "id": "231d354d-3fce-4b7e-8ad7-604c2b1d6cc7",
+      "disruptionId": "5410af0b-3e11-42ac-a585-b0fda77a5e49",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "police_activity",
+        "label": "Polizeieinsatz"
+      },
+      "headline": "Endmeldung: S 6 Haar",
+      "summary": "Die Züge können wieder im Bereich Haar fahren.",
+      "text": "<p>Es&nbsp;kommt&nbsp;zu keinen Beeinträchtigungen mehr.&nbsp;</p><p>Der Polizeieinsatz ist beendet.</p>",
+      "durationBegin": "16.12.2026",
+      "durationEnd": "17.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/5410af0b-3e11-42ac-a585-b0fda77a5e49",
+      "images": [],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 6",
+          "filterName": "S 6 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "16.12.2026 23:57",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/231d354d-3fce-4b7e-8ad7-604c2b1d6cc7",
+      "magnoliaPath": "/aktuell/bayern/no_service_police_activity"
+    },
+    {
       "id": "fe1fa1d6-dfee-4699-9b0a-8cb769f4a247",
       "disruptionId": "58f43350-fcb8-4965-894e-b18b8efcc57a",
       "author": "S_BAHN_MUC",
@@ -361,41 +398,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/fe1fa1d6-dfee-4699-9b0a-8cb769f4a247",
       "magnoliaPath": "/aktuell/bayern/reduced_service_construction1"
-    },
-    {
-      "id": "99ea5cbd-07cd-4ec2-81a5-cda897c113fa",
-      "disruptionId": "5a787653-cebd-45c0-9df8-83ad860d7d00",
-      "author": "FERNVERKEHR_AG",
-      "cause": {
-        "category": "police_activity",
-        "label": "Entschärfung einer Fliegerbombe"
-      },
-      "headline": "Entschärfung einer Weltkriegsbombe in Witten",
-      "summary": "Aufgrund der Entschärfung einer Weltkriegsbombe kommt es in Witten zu Beeinträchtigungen im Fernverkehr der Deutschen Bahn. Die betroffenen Züge müssen umgeleitet werden. Die Halte Hagen, Wuppertal und Solingen entfallen. Ersatzhalt ist Düsseldorf.",
-      "text": "<strong><strong>Betroffen sind folgende Verbindungen im Fernverkehr:</strong></strong><ul><li>ICE-Züge Hamburg - Bremen - Dortmund - Wuppertal - Köln</li><li>IC-Züge Hannover - Dortmund - Köln</li></ul><p>Sobald uns neue Informationen vorliegen, werden wir Sie an dieser Stelle auf dem Laufenden halten.&nbsp;</p><p>Bitte informieren Sie sich nochmals vor Reiseantritt über Ihre Verbindung auf&nbsp;bahn.de, im&nbsp;DB Navigator&nbsp;oder bei der telefonischen Reiseauskunft 030/2970.</p>",
-      "durationBegin": "16.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/5a787653-cebd-45c0-9df8-83ad860d7d00",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "LONG_DISTANCE"
-      ],
-      "states": [
-        "NW"
-      ],
-      "lines": [
-        {
-          "name": "ICE/IC",
-          "filterName": "",
-          "property": "LONG_DISTANCE"
-        }
-      ],
-      "lastModified": "16.12.2026 15:08",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/99ea5cbd-07cd-4ec2-81a5-cda897c113fa",
-      "magnoliaPath": "/aktuell/fernverkehr-ag/no_service_police_activity"
     },
     {
       "id": "df6ce20b-2fe3-4a10-9d4c-2a43ed771262",
@@ -1951,17 +1953,17 @@
         "label": "Reparatur an der Strecke"
       },
       "headline": "S1 Freising/Flughafen: Reparatur an der Strecke bei Pulling",
-      "summary": "Aktuell verkehren die Züge ab Neufahrn komplett zum Flughafen.",
-      "text": "<p>Wir haben für Sie einen <strong>Ersatzverkehr </strong>mit <strong>Bussen </strong>zwischen <strong>Neufahrn </strong>und <strong>Freising </strong>eingerichtet. Bitte nutzen Sie nur die Fahrzeuge mit speziell gekennzeichneter \"Ersatzverkehr\" Beschilderung.</p><p>Der Grund hierfür ist eine Reparatur an der Strecke im Bereich Pulling.</p>",
+      "summary": "Die Züge verkehren aktuell wieder fahrplanmäßig ab Neufahrn  von/nach Freising/Flughafen.",
+      "text": "<p><strong>Der Ersatzverkehr zwischen Neufahrn und Freising endet mit 00:00 Uhr.</strong></p><p><strong>Folgende S-Bahnen fahren fahrplanmäßig ab Neufahrn nach Freising/Flughafen:</strong></p><p>S1 Neufahrn Abfahrt 00:16 Uhr → Freising Ankunft 00:24 Uhr</p><p>S1 Neufahrn Abfahrt 00:56 Uhr → Freising Ankunft 01:04 Uhr</p><p>S1 Neufahrn Abfahrt 01:36 Uhr → Freising Ankunft 01:44 Uhr</p><p>S1 Neufahrn Abfahrt 02:16 Uhr → Freising Ankunft 02:24 Uhr</p><p><strong>Zudem fährt</strong></p><p>S1 Freising Abfahrt 00:14 Uhr → Leuchtenbergring Ankunft 01:06 Uhr<strong> auf dem Regelweg.</strong></p><p>Die Reparatur an der Strecke im Bereich Pulling dauert weiterhin an.</p>",
       "durationBegin": "16.12.2026",
       "durationEnd": "17.12.2026",
       "mapHref": "https://karte.bahn.de/detail/77a7c996-7445-409e-8f44-9cc5d6f0e6b9",
       "images": [
         {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-16/2ad0f7b5-c74c-4791-bc4b-edfc887b4555st%25C3%25B6rungskarte_20261216-140911.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-16/2ad0f7b5-c74c-4791-bc4b-edfc887b4555st%25C3%25B6rungskarte_20261216-140911.png",
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-17/b41bc955-4c50-43f5-b0d2-f5614feb5c34st%25C3%25B6rungskarte_20261216-235746.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-17/b41bc955-4c50-43f5-b0d2-f5614feb5c34st%25C3%25B6rungskarte_20261216-235746.png",
           "info": "",
-          "alt": "Störungskarte 16.12.2026 14:09:11",
+          "alt": "Störungskarte 16.12.2026 23:57:46",
           "openInNewTab": true
         }
       ],
@@ -1980,7 +1982,7 @@
           "property": "SBAHN"
         }
       ],
-      "lastModified": "16.12.2026 15:11",
+      "lastModified": "17.12.2026 00:02",
       "expand": true,
       "topDisruption": false,
       "detailPageRel": "nofollow",
@@ -2088,58 +2090,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/3c7db563-c5a4-4373-aaa5-7523dd13d4a0",
       "magnoliaPath": "/aktuell/bayern/impairment_construction0"
-    },
-    {
-      "id": "30071b6b-d07b-4568-9c32-d4074e67a49c",
-      "disruptionId": "e68a10e4-fa09-498f-8106-72010e1c9ed8",
-      "author": "REGIO_MITTE",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an der Oberleitung"
-      },
-      "headline": "Die Strecke zwischen Karlsruhe-Durlach und Grötzingen ist am 16.12.26 von 15 Uhr bis 22 Uhr nur eingleisig befahrbar.",
-      "summary": "Der Grund sind Bauarbeiten.",
-      "text": "<p>↔️ <strong>Betroffener Abschnitt: </strong>Karlsruhe-Durlach &lt;&gt; Grötzingen</p><p>🚉 <strong>Betroffene Linien:</strong></p><ul><li>RB45 - Karlsruhe &lt;&gt; Bretten &lt;&gt; Eppingen &lt;&gt; Schwaigern(Württ) &lt;&gt; Heilbronn</li></ul><p>❌<strong>&nbsp;Einschränkungen:</strong> Es kommt zu Verspätungen von 5 bis 10 Minuten in beide Richtungen.</p><p>Bitte rechnen Sie für die Dauer auf jeden Fall&nbsp;<strong>mehr Reisezeit</strong>&nbsp;ein.&nbsp;</p><p>Informieren Sie sich kurz vor der Fahrt über Ihren Zug im DB Navigator oder unter www.bahn.de.</p><p>In der Reiseauskunft werden Ihnen alternative Verbindungen angezeigt.</p><p>Zusätzlich finden Sie uns auch unter @region_mitte auf X (ehemals Twitter).</p><p>Für die Ihnen entstehenden Unannehmlichkeiten bitten wir um Entschuldigung und hoffen auf Ihr Verständnis.</p><p><strong>DB Regio AG, Region Mitte</strong></p>",
-      "durationBegin": "16.12.2026",
-      "durationEnd": "16.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/e68a10e4-fa09-498f-8106-72010e1c9ed8",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_mitte/2026-12-16/30729df7-e086-47d1-9702-1d56d65f1efcst%25C3%25B6rungskarte_20261215-131248.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_mitte/2026-12-16/30729df7-e086-47d1-9702-1d56d65f1efcst%25C3%25B6rungskarte_20261215-131248.png",
-          "info": "",
-          "alt": "Störungskarte 15.12.2026 13:12:48",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_mitte/2026-12-16/297f4ec0-9277-4e3b-a611-c1e443f3e410st%25C3%25B6rungskarte_20261215-131233.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_mitte/2026-12-16/297f4ec0-9277-4e3b-a611-c1e443f3e410st%25C3%25B6rungskarte_20261215-131233.png",
-          "info": "",
-          "alt": "Störungskarte 15.12.2026 13:12:33",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BW"
-      ],
-      "lines": [
-        {
-          "name": "RB 45",
-          "filterName": "RB 45",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "16.12.2026 08:01",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/30071b6b-d07b-4568-9c32-d4074e67a49c",
-      "magnoliaPath": "/aktuell/mitte/impairment_technical_problem_railway_section"
     },
     {
       "id": "b181c5ce-11b9-4cec-bc0e-99694232624b",
@@ -2582,64 +2532,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/436962d5-9cd8-4e2f-a11a-d956151945b6",
       "magnoliaPath": "/aktuell/bayern/modified_service_construction5"
-    },
-    {
-      "id": "8c284278-f773-45e7-92cc-c00f8d518425",
-      "disruptionId": "451277cb-c5bf-4810-8b70-eb66f08d2fe0",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Baustelleninformation für die S8 in den Nächten vom 16. Dezember bis 18. Dezember 2026",
-      "summary": "Es kommt zu folgenden Einschränkungen:",
-      "text": "<p>📅 <strong>Zeitraum: </strong>16. Dezember bis 18. Dezember 2026 jeweils von 21:20 Uhr bis 02:20 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S8</p><p>🚧 <strong>Streckenabschnitt:</strong> Johanneskirchen ↔ Flughafen</p><p>❌ <strong>Einschränkungen: </strong>Zugausfälle und 40-Minuten-Takt zwischen Johanneskirchen und Flughafen</p><p><strong>Hinweis</strong>:</p><ul><li>Bitte beachten Sie, dass gleichzeitig Bauarbeiten auf der Linie S1 stattfinden. Zwischen Neufahrn und Flughafen besteht ein Ersatzverkehr mit Bussen.</li></ul><p>↪️<strong>&nbsp;Alternative: </strong>Nächste S8</p><p>ℹ️&nbsp;<strong>Grund: </strong>Instandhaltungsarbeiten</p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p><p>Fernverkehrsfahrkarten der Deutschen Bahn und Fahrkarten nach dem Deutschland-Tarif gelten auch in den MVG-Verkehrsmitteln zur Fahrt zum nächsten Bahnhof.</p>",
-      "durationBegin": "16.12.2026",
-      "durationEnd": "18.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/451277cb-c5bf-4810-8b70-eb66f08d2fe0",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-11/c7e9711e-69a0-4e74-b848-270a0f9a9c36st%25C3%25B6rungskarte_20261211-131336.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-11/c7e9711e-69a0-4e74-b848-270a0f9a9c36st%25C3%25B6rungskarte_20261211-131336.png",
-          "info": "",
-          "alt": "Störungskarte 11.12.2026 13:13:36",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-11/f169231f-8efe-45ba-a5b1-081f26367329S8%2BMJK-MFHT%2B16.02.-17.02.2027.pdf",
-          "label": "S8 MJK-MFHT 16.02.-17.02.2027.pdf",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-11/40967e43-b0b8-4cc8-90f9-a0420c027aecS8%2BMJK-MFHT%2B17.02.-18.02.2027.pdf",
-          "label": "S8 MJK-MFHT 17.02.-18.02.2027.pdf",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "S 8",
-          "filterName": "S 8 München",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "11.12.2026 13:40",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/8c284278-f773-45e7-92cc-c00f8d518425",
-      "magnoliaPath": "/aktuell/bayern/modified_service_construction4"
     },
     {
       "id": "d3bf6b90-6c35-414a-944a-c9b37a1a83cc",
