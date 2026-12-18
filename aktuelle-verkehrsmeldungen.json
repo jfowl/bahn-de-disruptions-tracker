@@ -2,53 +2,6 @@
   "topDisruptions": [],
   "disruptions": [
     {
-      "id": "a2016210-4172-44f9-ac6e-7af56168fbc8",
-      "disruptionId": "e9f3ae6e-5f5b-4d13-9ec9-7527e3e3f0ba",
-      "author": "FERNVERKEHR_AG",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an der Oberleitung"
-      },
-      "headline": "Beeinträchtigung zwischen Bremen und Osnabrück.",
-      "summary": "Aufgrund einer Reparatur an der Oberleitung zwischen Bremen und Osnabrück  kommt es derzeit zu Beeinträchtigungen im Fernverkehr der Deutschen Bahn. Dadurch kann es zu Haltausfällen kommen in Bremen, Osnabrück, Münster und Recklinghausen.\n",
-      "text": "<strong><strong>Betroffen sind folgende Verbindungen im Fernverkehr:</strong></strong><ul><li>Alle ICE-Züge Hamburg - Bremen - Osnabrück - Dortmund</li></ul><p></p><p>Unser Personal vor Ort arbeitet unter Hochdruck an der Beseitigung der Störung. Sobald uns neue Informationen vorliegen, werden wir Sie an dieser Stelle auf dem Laufenden halten.&nbsp;</p><p>Bitte informieren Sie sich nochmals vor Reiseantritt über Ihre Verbindung auf bahn.de, im DB Navigator&nbsp;oder bei der telefonischen Reiseauskunft 030/2970.</p>",
-      "durationBegin": "18.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/e9f3ae6e-5f5b-4d13-9ec9-7527e3e3f0ba",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/db_fernverkehr/2026-12-18/cce815f0-a3ee-49af-aa53-1783d9da0c89st%25C3%25B6rungskarte_20261218-105121.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/db_fernverkehr/2026-12-18/cce815f0-a3ee-49af-aa53-1783d9da0c89st%25C3%25B6rungskarte_20261218-105121.png",
-          "info": "",
-          "alt": "Störungskarte 18.12.2026 10:51:21",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "LONG_DISTANCE"
-      ],
-      "states": [
-        "HH",
-        "SH",
-        "NW",
-        "HB",
-        "NI"
-      ],
-      "lines": [
-        {
-          "name": "ICE/IC",
-          "filterName": "",
-          "property": "LONG_DISTANCE"
-        }
-      ],
-      "lastModified": "18.12.2026 10:53",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/a2016210-4172-44f9-ac6e-7af56168fbc8",
-      "magnoliaPath": "/aktuell/fernverkehr-ag/massive_impairment_technical_problem_railway_section"
-    },
-    {
       "id": "a0dfee68-071c-45ee-b6e1-a417ed46089f",
       "disruptionId": "493b1167-9762-49df-a8f3-35b7dabe487e",
       "author": "FERNVERKEHR_AG",
@@ -94,67 +47,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/a0dfee68-071c-45ee-b6e1-a417ed46089f",
       "magnoliaPath": "/aktuell/fernverkehr-ag/impairment_technical_problem_railway_section27"
-    },
-    {
-      "id": "88bd8d4e-bf3e-4158-9597-0b235fbe421d",
-      "disruptionId": "31ae6ae7-1c17-4ee4-9ed8-f9bd6b3d81cc",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an der Oberleitung"
-      },
-      "headline": "Oberleitungsstörung RE5, RE51 und RB25 behoben",
-      "summary": "Die Oberleitungsstörung zwischen Stralsund Hbf und Demmin ist behoben. Es kommt weiterhin zu Verspätungen und wenigen Teil-Ausfällen auf den Linien der RE5 und RE51.\nAuf der Linie RB25 zwischen Stralsund Hbf und Barth verkehren im Moment noch Busse, der Zugverkehr wird jedoch wieder aufgenommen. Erster durchgehender Zug ab Stralsund 12:15 Uhr (RB18014) und ab Barth 13:01 (RB18017).",
-      "text": "<p></p>",
-      "durationBegin": "18.12.2026",
-      "durationEnd": "18.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/31ae6ae7-1c17-4ee4-9ed8-f9bd6b3d81cc",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://www.bahn.de/",
-          "label": "Reiseauskunft bahn.de",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BB",
-        "BE",
-        "MV"
-      ],
-      "lines": [
-        {
-          "name": "Bus RB25",
-          "filterName": "Bus RB25",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 25",
-          "filterName": "RB 25",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 5",
-          "filterName": "RE 5",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 51",
-          "filterName": "RE 51",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "18.12.2026 10:58",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/88bd8d4e-bf3e-4158-9597-0b235fbe421d",
-      "magnoliaPath": "/aktuell/nordost/reduced_service_technical_problem_railway_section1"
     },
     {
       "id": "5b87f029-c245-4e5f-8e1d-fcf062c0a8a2",
@@ -232,88 +124,12 @@
           "property": "SBAHN"
         }
       ],
-      "lastModified": "17.12.2026 15:11",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/5b87f029-c245-4e5f-8e1d-fcf062c0a8a2",
-      "magnoliaPath": "/aktuell/nord/unknown_effect_technical_problem_other1"
-    },
-    {
-      "id": "7487cd04-31de-4966-b1e7-fd64cbb9deec",
-      "disruptionId": "7ed9ed41-2e16-4754-a67c-4756ea7b7e5a",
-      "author": "REGIO_NORD",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an der Oberleitung"
-      },
-      "headline": "Beeinträchtigungen auf der Strecke zwischen Bremen Hbf und Bassum",
-      "summary": "Aufgrund einer Oberleitungsstörung im Bahnhof Syke ist der Zugverkehr zur Zeit beeinträchtigt. Die Strecke ist zwischen Bremen Hbf und Bassum in beide Richtungen gesperrt. ",
-      "text": "<p><strong>Betroffene Linie:&nbsp;</strong></p><ul><li>RE 9 (Osnabrück Hbf – (Bremen Hbf) – Bremerhaven-Lehe): Die Züge verkehren zwischen Osnabrück Hbf und Bassum sowie zwischen Bremen Hbf und Bremerhaven-Lehe. Die Züge entfallen im Abschnitt Bremen Hbf - Bassum.</li></ul><p>Ein Ersatzverkehr mit Bussen der Fa. FGS Reisen ist im Pendelverkehr zwischen Bremen Hbf und Bassum für Sie eingerichtet.</p><p>Reisende von Osnabrück Hbf nach Bremen Hbf und Bremen Hbf nach Osnabrück Hbf nutzen bitte alternativ die Züge der Linie RB 58 über Vechta.</p><p>Bitte rechnen Sie mit einer Reisezeitverlängerung von bis zu 60 Minuten.</p><p>Informationen zu der örtlichen Lage der jeweiligen Ersatzhaltestellen finden Sie unter db.info.&nbsp;&nbsp;</p><p>Bitte informieren Sie sich weiterhin unmittelbar vor Reiseantritt über Ihre Reiseverbindung in der Reiseauskunft unter bahn.de, in der App DB Navigator oder beim regionalen Kundendialog unter 0511 45901645.</p><p>Bei Verspätungen und Zugausfällen informieren Sie sich bitte über Ihre gesetzlichen Ansprüche auf bahn.de/fahrgastrechte.&nbsp;</p><p>Bei entstehenden Reisezeitverlängerungen bedanken wir uns für Ihre Geduld.&nbsp;</p>",
-      "durationBegin": "18.12.2026",
-      "durationEnd": "18.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/7ed9ed41-2e16-4754-a67c-4756ea7b7e5a",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-18/ebe79539-39bd-4ae4-9a35-0235ac6aa775st%25C3%25B6rungskarte_20261218-120559.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-18/ebe79539-39bd-4ae4-9a35-0235ac6aa775st%25C3%25B6rungskarte_20261218-120559.png",
-          "info": "",
-          "alt": "Störungskarte 18.12.2026 12:05:59",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://www.bahn.de/service/buchung/fahrgastrechte",
-          "label": "bahn.de/fahrgastrechte ",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://regional.bahn.de/regionen/niedersachsen-bremen/services/ran_kontakt",
-          "label": "Regionaler Kundendialog Niedersachsen und Bremen ",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://bahn.de",
-          "label": "bahn.de",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://www.bahn.de/service/mobile/db-navigator",
-          "label": "App DB Navigator ",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://www.bahnhof.de/",
-          "label": "Lageplan des Ersatzverkehrs  ",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "HB",
-        "NI"
-      ],
-      "lines": [
-        {
-          "name": "RE 9",
-          "filterName": "RE 9",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "18.12.2026 12:07",
+      "lastModified": "18.12.2026 15:34",
       "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/7487cd04-31de-4966-b1e7-fd64cbb9deec",
-      "magnoliaPath": "/aktuell/nord/no_service_technical_problem_railway_section1"
+      "detailPagePath": "/service/fahrplaene/5b87f029-c245-4e5f-8e1d-fcf062c0a8a2",
+      "magnoliaPath": "/aktuell/nord/unknown_effect_technical_problem_other1"
     },
     {
       "id": "c840ae28-14a7-41d6-9386-6c739bcd085c",
@@ -331,8 +147,8 @@
       "mapHref": "https://karte.bahn.de/detail/6e4bdf24-cdc8-464d-87bd-a017408ba96d",
       "images": [
         {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-18/c338deae-9a95-4a47-80ec-c81afdd8eda8st%25C3%25B6rungskarte_20261218-075848.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-18/c338deae-9a95-4a47-80ec-c81afdd8eda8st%25C3%25B6rungskarte_20261218-075848.png",
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-18/e41d04f8-a3ca-4723-a744-18ad3a1252d0st%25C3%25B6rungskarte_20261218-075848.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-18/e41d04f8-a3ca-4723-a744-18ad3a1252d0st%25C3%25B6rungskarte_20261218-075848.png",
           "info": "",
           "alt": "Störungskarte 18.12.2026 07:58:48",
           "openInNewTab": true
@@ -341,14 +157,14 @@
       "downloads": [],
       "links": [
         {
-          "href": "https://regional.bahn.de/regionen/niedersachsen-bremen/services/ran_kontakt",
-          "label": "Regionaler Kundendialog Niedersachsen und Bremen ",
+          "href": "https://www.bahn.de/service/mobile/db-navigator",
+          "label": "App DB Navigator ",
           "info": "",
           "openInNewTab": true
         },
         {
-          "href": "https://www.bahn.de/service/mobile/db-navigator",
-          "label": "App DB Navigator ",
+          "href": "https://regional.bahn.de/regionen/niedersachsen-bremen/services/ran_kontakt",
+          "label": "Regionaler Kundendialog Niedersachsen und Bremen ",
           "info": "",
           "openInNewTab": true
         },
@@ -379,7 +195,7 @@
           "property": "REGIONAL"
         }
       ],
-      "lastModified": "18.12.2026 12:05",
+      "lastModified": "18.12.2026 17:27",
       "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
@@ -449,51 +265,25 @@
       "magnoliaPath": "/aktuell/nord/massive_impairment_technical_problem_railway_section4"
     },
     {
-      "id": "3d64b385-7fcc-4592-a3bc-048e1a7d4962",
-      "disruptionId": "1ec42b17-766b-4c86-a897-8f0097e601d3",
-      "author": "REGIO_NORD",
+      "id": "e872cc9e-fc91-490d-8acf-0912dca529af",
+      "disruptionId": "2d51134b-e327-4099-86df-c66911db5863",
+      "author": "REGIO_NORDOST",
       "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an der Strecke"
+        "category": "technical_problem_vehicle",
+        "label": "Technischer Defekt an einem anderen Zug"
       },
-      "headline": "Beeinträchtigungen zwischen Neumünster und Rendsburg beendet",
-      "summary": "Reparatur an der Strecke in Nortorf beendet. Es kann noch zu Verspätungen im Regionalverkehr auf der Linie RE 7 zwischen Neumünster und Rendsburg kommen. Bitte Reiseverbindung prüfen.",
-      "text": "<p>Die Reparatur an der Strecke in Nortorf ist beendet. Es kann noch zu Verspätungen auf der Linie RE 7 zwischen Neumünster und Rendsburg kommen. Bitte prüfen Sie Ihre Reiseverbindung regelmäßig.</p>",
+      "headline": "REFEX: Information ",
+      "summary": "Ausfall FEX21917  von  Berlin Hbf bis Flughafen BER . Grund: Reparatur an einem anderen Zug. Nutzen Sie den nachfolgenden Zug ab Berlin Hbf (18:00)",
+      "text": "<p></p>",
       "durationBegin": "18.12.2026",
       "durationEnd": "18.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/1ec42b17-766b-4c86-a897-8f0097e601d3",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-18/9b5e4f67-3e7e-496d-b6dd-e43d64018bc7st%25C3%25B6rungskarte_20261218-103731.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-18/9b5e4f67-3e7e-496d-b6dd-e43d64018bc7st%25C3%25B6rungskarte_20261218-103731.png",
-          "info": "",
-          "alt": "Störungskarte 18.12.2026 10:37:31",
-          "openInNewTab": true
-        }
-      ],
+      "mapHref": "https://karte.bahn.de/detail/2d51134b-e327-4099-86df-c66911db5863",
+      "images": [],
       "downloads": [],
       "links": [
         {
-          "href": "https://www.bahn.de/service/buchung/fahrgastrechte",
-          "label": "bahn.de/fahrgastrechte ",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://regional.bahn.de/regionen/niedersachsen-bremen/services/ran_kontakt",
-          "label": "Regionaler Kundendialog Niedersachsen und Bremen ",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://bahn.de",
-          "label": "bahn.de",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://www.bahn.de/service/mobile/db-navigator",
-          "label": "App DB Navigator ",
+          "href": "https://www.bahn.de/",
+          "label": "Reiseauskunft bahn.de",
           "info": "",
           "openInNewTab": true
         }
@@ -502,22 +292,22 @@
         "REGIONAL"
       ],
       "states": [
-        "HH",
-        "SH"
+        "BB",
+        "BE"
       ],
       "lines": [
         {
-          "name": "RE 7",
-          "filterName": "RE 7",
+          "name": "RE FEX",
+          "filterName": "RE FEX",
           "property": "REGIONAL"
         }
       ],
-      "lastModified": "18.12.2026 11:56",
+      "lastModified": "18.12.2026 17:22",
       "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/3d64b385-7fcc-4592-a3bc-048e1a7d4962",
-      "magnoliaPath": "/aktuell/nord/impairment_technical_problem_railway_section7"
+      "detailPagePath": "/service/fahrplaene/e872cc9e-fc91-490d-8acf-0912dca529af",
+      "magnoliaPath": "/aktuell/nordost/reduced_service_technical_problem_vehicle7"
     },
     {
       "id": "6f56af90-0629-49f9-99a2-83f4c1168556",
@@ -528,7 +318,7 @@
         "label": "Reparatur an der Strecke"
       },
       "headline": "Derzeit Verspätungen auf der S5 zwischen Neugraben und Stade.",
-      "summary": "Auf der S5 zwischen Neugraben und Stade  kommt es derzeit zu Verspätungen. Grund: Weichenstörung. Nutzen Sie alternativ die Linienbusse und den RE5.",
+      "summary": "Auf der S5 zwischen Neugraben und Stade  kommt es derzeit zu Verspätungen. Grund: Störung am Bahnübergang. Nutzen Sie alternativ die Linienbusse und den RE5.",
       "text": "<p></p>",
       "durationBegin": "18.12.2026",
       "durationEnd": "20.12.2026",
@@ -537,14 +327,14 @@
       "downloads": [],
       "links": [
         {
-          "href": "https://geofox.de/web/de/connections?anyHandicap=5&extraFare=0",
-          "label": "Barrierefreie Verbindungssuche in der Fahrplanauskunft",
+          "href": "https://www.hvv.de/de/fahrplanauskunft-47242",
+          "label": "Verbindungssuche in der Fahrplanauskunft",
           "info": "",
           "openInNewTab": true
         },
         {
-          "href": "https://www.hvv.de/de/fahrplanauskunft-47242",
-          "label": "Verbindungssuche in der Fahrplanauskunft",
+          "href": "https://geofox.de/web/de/connections?anyHandicap=5&extraFare=0",
+          "label": "Barrierefreie Verbindungssuche in der Fahrplanauskunft",
           "info": "",
           "openInNewTab": true
         }
@@ -568,7 +358,7 @@
           "property": "SBAHN"
         }
       ],
-      "lastModified": "18.12.2026 10:53",
+      "lastModified": "18.12.2026 17:23",
       "expand": true,
       "topDisruption": false,
       "detailPageRel": "nofollow",
@@ -693,6 +483,103 @@
       "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/29be079d-dfea-41ee-aa33-c2b1ddcc0220",
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
+    },
+    {
+      "id": "86f9ba8d-0504-4ccc-af1c-14ef6359e5ec",
+      "disruptionId": "bb96bd95-d684-4a87-a902-407ecee3461e",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "construction",
+        "label": "Bauarbeiten"
+      },
+      "headline": "🔴Kurzfristige Bauarbeiten auf der Linie S2  heute Nacht, von Freitag, 18. Dezember  auf 19. Dezember",
+      "summary": "Es kommt zu folgenden Einschränkungen:",
+      "text": "<p>📅 <strong>Zeitraum: </strong>Freitag, 18. Dezember auf 19. Dezember von 21:00 Uhr bis 05 Uhr</p><p><strong>🚈</strong> <strong>Linie:</strong> S2</p><p>🚧 <strong>Streckenabschnitt:</strong> Leuchtenbergring ↔ Riem</p><p>❌ <strong>Einschränkungen: </strong>kein S-Bahn-Verkehr</p><p><strong>Hinweis:</strong></p><ul><li>Fahrgäste in Richtung Erding steigen bitte schon am Ostbahnhof in den Ersatzverkehr mit Bus um.</li></ul><p>↪️<strong>&nbsp;Alternative: </strong></p><p>🔹Ersatzverkehr mit Bussen zwischen Ostbahnhof und Riem🔹Ostbahnhof ↔ Leuchtenbergring: S1, S4, S6 und S8🔹Ostbahnhof ↔ Berg am Laim: S4 und S6</p><p>🚏<strong> Hinweise zu Ersatzhaltestellen</strong>:</p><p>🔹Ostbahnhof: Friedenstraße</p><p>🔹Leuchtenbergring: Ampfingstraße, beidseitig 🚉59</p><p>🔹Berg am Laim: Baumkirchner Straße, beidseitig 🚉187/190/191</p><p>🔹Riem: Mittbacher Straße, 🚉 190/194</p><p>ℹ️&nbsp;<strong>Grund: </strong>Kurzfristige Bauarbeiten</p><p>🚳 <strong>Fahrrad: </strong>Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>Bitte informieren Sie sich unmittelbar vor Fahrtantritt über mögliche Änderungen in den digitalen Reiseauskunftsmedien.</p><p>Fernverkehrsfahrkarten der Deutschen Bahn und Fahrkarten nach dem Deutschland-Tarif gelten auch in den MVG-Verkehrsmitteln zur Fahrt zum nächsten Bahnhof.</p>",
+      "durationBegin": "18.12.2026",
+      "durationEnd": "19.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/bb96bd95-d684-4a87-a902-407ecee3461e",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-18/0d4ab222-8ce0-4aa3-bd90-a0456d9dfdd6st%25C3%25B6rungskarte_20261218-141520.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-18/0d4ab222-8ce0-4aa3-bd90-a0456d9dfdd6st%25C3%25B6rungskarte_20261218-141520.png",
+          "info": "",
+          "alt": "Störungskarte 18.12.2026 14:15:20",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "RE/RB",
+          "filterName": "",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "18.12.2026 17:56",
+      "expand": true,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/86f9ba8d-0504-4ccc-af1c-14ef6359e5ec",
+      "magnoliaPath": "/aktuell/bayern/no_service_construction"
+    },
+    {
+      "id": "df19067d-df6f-45d9-9933-cc2421958a41",
+      "disruptionId": "61657e08-9071-471e-bd72-ac9144344f6c",
+      "author": "S_BAHN_RM",
+      "cause": {
+        "category": "other_cause",
+        "label": "Kurzfristige Erkrankung von Personal"
+      },
+      "headline": "Zugausfälle zwischen Frankfurt(Main)Süd - Kronberg(Taunus)",
+      "summary": "Bei der S-Bahn Rhein-Main kommt es zu Einschränkungen.",
+      "text": "<strong>🚆 Betroffene Linie:</strong><ul><li>S4: Kronberg(Taunus) - Frankfurt(Main)West - Frankfurt Hbf (tief) - Frankfurt(Main) Süd</li></ul><p></p><strong>🗓️ Zeitraum:</strong><ul><li>Am Samstag, 19. Dezember von 19 Uhr bis voraussichtlich 3:30 Uhr.</li></ul><p></p><strong>⚠️ Beeinträchtigung:</strong><ul><li>Auf der S4 ist kein Betrieb möglich.</li></ul><p></p><strong>↪️ Empfehlung und 🚍 Ersatzverkehr:</strong><ul><li>Nutzen Sie alternativ die S3 und S5 zwischen Frankfurt(Main)Süd - Frankfurt-Rödelheim - Niederhöchstadt (S3).</li><li>Wir haben einen Ersatzverkehr mit drei Bussen der Firma Holiday Reisen zwischen Frankfurt-Rödelheim - Niederhöchstadt - Kronberg(Taunus) für Sie eingerichtet.</li></ul><p>Den Umgebungsplan zum Ersatzverkehr an Ihrer Station finden Sie auch auf www.dbinfo.de. Beachten Sie, dass eine Fahrradmitnahme im Bus nicht möglich ist.</p><p></p><p>Bitte informieren Sie sich kurz vor Abfahrt Ihrer Fahrt über die aktuelle&nbsp;Betriebslage unter bahn.de oder in der DB Navigator-App.</p><p>Achten Sie bitte auch auf die Ansagen und Anzeigen an den Stationen&nbsp;und Zügen.&nbsp;</p><p></p><p>📞 Telefonisch erreichen Sie den Kundendialog in Hessen unter:</p><p><strong>069 244-45710</strong></p>",
+      "durationBegin": "19.12.2026",
+      "durationEnd": "20.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/61657e08-9071-471e-bd72-ac9144344f6c",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-18/abc7d255-57c9-4e82-8f99-f9961c0a8961st%25C3%25B6rungskarte_20261218-150330.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-18/abc7d255-57c9-4e82-8f99-f9961c0a8961st%25C3%25B6rungskarte_20261218-150330.png",
+          "info": "",
+          "alt": "Störungskarte 18.12.2026 15:03:30",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.dbinfo.de",
+          "label": "Umgebungsplan zum Ersatzverkehr an Ihrer Station",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "HE"
+      ],
+      "lines": [
+        {
+          "name": "S 4",
+          "filterName": "S 4 Rhein-Main",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "18.12.2026 15:13",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/df19067d-df6f-45d9-9933-cc2421958a41",
+      "magnoliaPath": "/aktuell/hessen/no_service_other_cause"
     },
     {
       "id": "fe1fa1d6-dfee-4699-9b0a-8cb769f4a247",
@@ -2188,43 +2075,6 @@
       "magnoliaPath": "/aktuell/nord/impairment_construction"
     },
     {
-      "id": "c3de765f-16f9-48cb-91ff-d40931849ade",
-      "disruptionId": "9242f838-8897-47ce-b874-7aa822aeb6df",
-      "author": "DEUTSCHE_BAHN",
-      "cause": {
-        "category": "technical_problem_vehicle",
-        "label": "Technische Störung am Zug"
-      },
-      "headline": "Technische Störung am Fahrzeug",
-      "summary": "Technische Störung am Fahrzeug",
-      "text": "<p>Aufgrund eines technischen Defekts am Fahrzeug fällt dieser Zug aus. Wir arbeiten an der Einrichtung eines Ersatzverkehrs, warten aber noch auf die Bestätigung unserer Partner. Bitte berücksichtigen Sie dies bei Ihrer Reiseplanung.</p><p>Wir bitten um Ihr Verständnis und entschuldigen uns für die entstandenen Unannehmlichkeiten.</p>",
-      "durationBegin": "18.12.2026",
-      "durationEnd": "18.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/9242f838-8897-47ce-b874-7aa822aeb6df",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BW"
-      ],
-      "lines": [
-        {
-          "name": "SWE RB42",
-          "filterName": "SWE RB42",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "18.12.2026 11:43",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/c3de765f-16f9-48cb-91ff-d40931849ade",
-      "magnoliaPath": "/aktuell/impairment_technical_problem_vehicle0"
-    },
-    {
       "id": "f0b041c5-94af-4f8b-9513-7e9907be9f01",
       "disruptionId": "0e6ab07b-73fb-4640-a188-19d8ddf38365",
       "author": "DEUTSCHE_BAHN",
@@ -3295,6 +3145,71 @@
       "magnoliaPath": "/aktuell/suedost/additional_service_technical_problem_railway_section"
     },
     {
+      "id": "766467a1-c761-4813-93e5-7904a4be83dc",
+      "disruptionId": "f9dc79d8-b44b-46d7-aa00-8a5e6afe0c88",
+      "author": "S_BAHN_HH",
+      "cause": {
+        "category": "police_activity",
+        "label": "Feuerwehreinsatz auf der Strecke"
+      },
+      "headline": "Derzeit Verspätungen auf der S1, S2, S3 und S5.",
+      "summary": "Auf der S1, S2, S3 und S5  kommt es derzeit zu Verspätungen. Grund: Feuerwehreinsatz.",
+      "text": "<p>Wegen eines vorangegangenen Feuerwehreinsatz im Bereich Jungfernstieg kommt es auf allen Linien zu Verspätung</p>",
+      "durationBegin": "18.12.2026",
+      "durationEnd": "18.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/f9dc79d8-b44b-46d7-aa00-8a5e6afe0c88",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.hvv.de/de/fahrplanauskunft-47242",
+          "label": "Verbindungssuche in der Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://geofox.de/web/de/connections?anyHandicap=5&extraFare=0",
+          "label": "Barrierefreie Verbindungssuche in der Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "HH"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 2",
+          "filterName": "S 2 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 3",
+          "filterName": "S 3 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 5",
+          "filterName": "S 5 Hamburg",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "18.12.2026 17:34",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/766467a1-c761-4813-93e5-7904a4be83dc",
+      "magnoliaPath": "/aktuell/nord/significant_delays_police_activity"
+    },
+    {
       "id": "80c21622-14f7-4ef9-8bb1-178b44a5c501",
       "disruptionId": "1579341b-2c8f-4208-bdd8-1ba26445b92f",
       "author": "S_BAHN_HH",
@@ -3306,7 +3221,7 @@
       "summary": "An der Station Barmbek ist der Aufzug zur S-Bahn außer Betrieb. Bitte nutzen Sie als Alternative die U-Bahnlinie U3 ab Hauptbahnhof oder Landungsbrücken. / The elevator to the S-Bahn at Barmbek is out of service. Please use line U3 from central station or Landungsbrücken as alternative.",
       "text": "<p>Für mobilitätseingeschränkte Fahrgäste empfehlen wir folgende Alternative:</p><p></p><p>Barrierefreie Umfahrung:</p><p><strong>Nutzung der&nbsp;U-Bahnlinie U3&nbsp;ab&nbsp;Hauptbahnhof, oder Landungsbrücken.</strong></p><p></p><p>Weitere Informationen:&nbsp;www.hvv.de/aufzuege</p><p></p><p>Barrier-free access to the S-Bahn at Barmbek is currently unavailable.</p><p>We recommend the following alternative for passengers with limited mobility:</p><p></p><p>Barrier-free alternative:</p><p><strong>Use&nbsp;U3&nbsp;from&nbsp;Hauptbahnhof or Landungsbrücken.</strong></p><p></p><p>More information:&nbsp;www.hvv.de/en/lifts</p>",
       "durationBegin": "17.12.2026",
-      "durationEnd": "18.12.2026",
+      "durationEnd": "20.12.2026",
       "mapHref": "https://karte.bahn.de/detail/1579341b-2c8f-4208-bdd8-1ba26445b92f",
       "images": [],
       "downloads": [],
@@ -3329,7 +3244,7 @@
           "property": "SBAHN"
         }
       ],
-      "lastModified": "17.12.2026 15:02",
+      "lastModified": "18.12.2026 14:40",
       "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
