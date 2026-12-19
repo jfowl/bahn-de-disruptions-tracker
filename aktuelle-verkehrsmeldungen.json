@@ -2,64 +2,6 @@
   "topDisruptions": [],
   "disruptions": [
     {
-      "id": "0446ec11-0a66-4781-ba6a-629634de2cef",
-      "disruptionId": "79bf393b-57a9-4900-a532-73ecd094b023",
-      "author": "FERNVERKEHR_AG",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an einem Signal"
-      },
-      "headline": "Beeinträchtigungen zwischen Hamburg Hbf und Hamburg Dammtor",
-      "summary": "Aufgrund einer Reparatur an einem Signal zwischen Hamburg Hbf und Hamburg Dammtor kommt es derzeit zu Beeinträchtigungen im Fernverkehr der Deutschen Bahn. Dadurch kommt es zu Verspätungen.\n",
-      "text": "<p><strong>Betroffen sind folgende Verbindungen im Fernverkehr:</strong></p><ul><li>ICE-Züge aus/in Richtung Berlin</li><li>ICE/IC-Züge aus/in Richtung Frankfurt (M) bzw. NRW</li><li>ICE-Züge (Kiel/Lübeck –) Hamburg – Hannover – Würzburg – München/Wien</li><li>RJ-Züge Hamburg – Berlin – Dresden – Praha</li><li>RJ-Züge Hamburg – Padborg – Kopenhagen</li></ul><p>Unser Personal vor Ort arbeitet unter Hochdruck an der Beseitigung der Störung. Sobald uns neue Informationen vorliegen, werden wir Sie an dieser Stelle auf dem Laufenden halten.</p><p>Bitte informieren Sie sich nochmals vor Reiseantritt über Ihre Verbindung auf bahn.de, im DB Navigator&nbsp;oder bei der telefonischen Reiseauskunft 030/2970.</p>",
-      "durationBegin": "19.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/79bf393b-57a9-4900-a532-73ecd094b023",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/db_fernverkehr/2026-12-19/a108341e-836e-4cae-ba85-9df159846094st%25C3%25B6rungskarte_20261219-030633.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/db_fernverkehr/2026-12-19/a108341e-836e-4cae-ba85-9df159846094st%25C3%25B6rungskarte_20261219-030633.png",
-          "info": "",
-          "alt": "Störungskarte 19.12.2026 03:06:33",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "LONG_DISTANCE"
-      ],
-      "states": [
-        "BW",
-        "BY",
-        "BE",
-        "BB",
-        "HB",
-        "HH",
-        "HE",
-        "MV",
-        "NI",
-        "NW",
-        "RP",
-        "SL",
-        "SN",
-        "ST",
-        "SH",
-        "TH"
-      ],
-      "lines": [
-        {
-          "name": "ICE/IC",
-          "filterName": "",
-          "property": "LONG_DISTANCE"
-        }
-      ],
-      "lastModified": "19.12.2026 03:12",
-      "expand": true,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/0446ec11-0a66-4781-ba6a-629634de2cef",
-      "magnoliaPath": "/aktuell/fernverkehr-ag/impairment_technical_problem_railway_section2"
-    },
-    {
       "id": "6619689d-fcdb-493c-b658-7d6fc0723194",
       "disruptionId": "f6330a21-b903-407d-82ac-a9b254866494",
       "author": "FERNVERKEHR_AG",
@@ -1980,6 +1922,43 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/55fef4b0-b3b7-4052-8c68-98d12670e6a3",
       "magnoliaPath": "/aktuell/fernverkehr-ag/massive_impairment_technical_problem_railway_section13"
+    },
+    {
+      "id": "1cbfe44c-9fd1-4ec9-98a4-67af02389728",
+      "disruptionId": "e939240a-cea0-4c12-a45f-d11889817d82",
+      "author": "S_BAHN_RM",
+      "cause": {
+        "category": "other_cause",
+        "label": "Kurzfristiger Personalausfall"
+      },
+      "headline": "Zugausfälle im Raum Frankfurt(Main)",
+      "summary": "Bei der S-Bahn Rhein-Main kommt es zu Einschränkungen. Der Grund ist ein kurzfristiger Personalausfall.",
+      "text": "<strong>🚆 Betroffene Linie:</strong><ul><li>S1: Wiesbaden Hbf - Hochheim(Main) - Frankfurt Hbf (tief) - Offenbach(Main)Ost - Rödermark-Ober Roden</li></ul><p></p><strong>🗓️ Zeitraum:</strong><ul><li>Am 19. Dezember ganztägig </li></ul><p></p><strong>⚠️ Beeinträchtigung:</strong><ul><li>Die S1 verkehrt im 30-Minuten-Takt.</li></ul><p></p><p>Bitte informieren Sie sich kurz vor Abfahrt Ihrer Fahrt über die aktuelle&nbsp;Betriebslage unter bahn.de oder in der DB Navigator-App.</p><p>Achten Sie bitte auch auf die Ansagen und Anzeigen an den Stationen&nbsp;und Zügen.&nbsp;</p><p></p><p>📞 Telefonisch erreichen Sie den Kundendialog in Hessen unter:&nbsp;</p><p><strong>069 244-45710</strong></p>",
+      "durationBegin": "19.12.2026",
+      "durationEnd": "19.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/e939240a-cea0-4c12-a45f-d11889817d82",
+      "images": [],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "HE"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 Rhein-Main",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "19.12.2026 06:47",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/1cbfe44c-9fd1-4ec9-98a4-67af02389728",
+      "magnoliaPath": "/aktuell/hessen/impairment_other_cause"
     },
     {
       "id": "9aaddec4-29bc-47c3-aeb8-646630cf036f",
