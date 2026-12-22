@@ -482,6 +482,100 @@
       "magnoliaPath": "/aktuell/nord/massive_impairment_technical_problem_railway_section4"
     },
     {
+      "id": "31d65391-1848-429e-bb76-b4590b1ef71a",
+      "disruptionId": "b074eb79-2348-41c8-9414-1e9be56557b7",
+      "author": "FERNVERKEHR_AG",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Reparatur an der Oberleitung"
+      },
+      "headline": "Beeinträchtigung zwischen Hamburg und Büchen/Berlin",
+      "summary": "Aufgrund einer Reparatur an der Oberleitung zwischen Schwarzenbek und Büchen kommt es derzeit zu Beeinträchtigungen im Fernverkehr der Deutschen Bahn. Dadurch kommt es zu Verspätungen.\n",
+      "text": "<strong><strong>Betroffen sind folgende Verbindungen im Fernverkehr:</strong></strong><ul><li>Alle ICE/IC und RJ Züge verspäten sich auf dem Abschnitt zwischen Hamburg und Büchen um etwa 15 Minuten.</li></ul><p>Unser Personal vor Ort arbeitet unter Hochdruck an der Beseitigung der Störung. Sobald uns neue Informationen vorliegen, werden wir Sie an dieser Stelle auf dem Laufenden halten.&nbsp;</p><p>Bitte informieren Sie sich nochmals vor Reiseantritt über Ihre Verbindung auf bahn.de, im DB Navigator&nbsp;oder bei der telefonischen Reiseauskunft 030/2970.</p>",
+      "durationBegin": "22.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/b074eb79-2348-41c8-9414-1e9be56557b7",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/db_fernverkehr/2026-12-22/5a7311ae-20e2-4785-8f0e-ecfec225bcffst%25C3%25B6rungskarte_20261222-181620.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/db_fernverkehr/2026-12-22/5a7311ae-20e2-4785-8f0e-ecfec225bcffst%25C3%25B6rungskarte_20261222-181620.png",
+          "info": "",
+          "alt": "Störungskarte 22.12.2026 18:16:20",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "LONG_DISTANCE"
+      ],
+      "states": [
+        "HH",
+        "MV"
+      ],
+      "lines": [
+        {
+          "name": "ICE/IC",
+          "filterName": "",
+          "property": "LONG_DISTANCE"
+        }
+      ],
+      "lastModified": "22.12.2026 18:18",
+      "expand": false,
+      "topDisruption": false,
+      "detailPagePath": "/service/fahrplaene/31d65391-1848-429e-bb76-b4590b1ef71a",
+      "magnoliaPath": "/aktuell/fernverkehr-ag/impairment_technical_problem_railway_section0"
+    },
+    {
+      "id": "8d5a26a6-2064-4d90-991a-fe008702c925",
+      "disruptionId": "0878dcab-55c9-4ea6-810e-f2624cf862b5",
+      "author": "REGIO_NORDOST",
+      "cause": {
+        "category": "technical_problem_vehicle",
+        "label": "Technische Störung am Zug"
+      },
+      "headline": "RE10 und RE11: Information ",
+      "summary": "Ausfall RE18186 von Taucha(Leipzig) bis Leipzig Hbf. Grund: Störung am Zug. Nutzen Sie den nachfolgenden Zug ab Taucha(Leipzig) (14:28)",
+      "text": "<p></p>",
+      "durationBegin": "22.12.2026",
+      "durationEnd": "22.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/0878dcab-55c9-4ea6-810e-f2624cf862b5",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.bahn.de/",
+          "label": "Reiseauskunft bahn.de",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BB",
+        "SN"
+      ],
+      "lines": [
+        {
+          "name": "RE 10",
+          "filterName": "RE 10",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 11",
+          "filterName": "RE 11",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "22.12.2026 14:02",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/8d5a26a6-2064-4d90-991a-fe008702c925",
+      "magnoliaPath": "/aktuell/nordost/reduced_service_technical_problem_vehicle"
+    },
+    {
       "id": "ecc51872-80bf-485d-a759-164a6452cc22",
       "disruptionId": "d42da186-6007-4b7b-8231-f12602e37f3a",
       "author": "S_BAHN_HH",
@@ -617,6 +711,54 @@
       "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/29be079d-dfea-41ee-aa33-c2b1ddcc0220",
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
+    },
+    {
+      "id": "fbaec387-eeeb-48bb-8d51-2ba0a310a723",
+      "disruptionId": "ebfa9fc1-b0af-4b7b-b6b6-cb852e2637f7",
+      "author": "REGIO_MITTE",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Reparatur an der Strecke"
+      },
+      "headline": "Die Strecke zwischen Meckesheim und Sinsheim(Elsenz) / Waibstadt ist im Moment gesperrt.",
+      "summary": "Der Grund ist eine Reparatur an der Strecke.",
+      "text": "<p>↔️ <strong>Betroffener Abschnitt: </strong>Meckesheim &lt;&gt; Sinsheim(Elsenz) / Waibstadt</p><p>🕜Dauer der Sperrung vom 22.12.2026, 22:30 Uhr bis vsl. 23.12.2026, 04:30 Uhr.</p><p>🚉 <strong>Betroffene Linien:</strong></p><ul><li>S7 - Heidelberg &lt;&gt; Neckargemünd &lt;&gt; Sinsheim &lt;&gt; Eppingen</li><li>S8 - Heidelberg &lt;&gt; Neckargemünd &lt;&gt; Meckesheim &lt;&gt; Aglasterhausen</li></ul><p>❌<strong>&nbsp;Einschränkungen:</strong> Züge der Linie S7 fallen zwischen Meckesheim und Sinsheim(Elsenz) Hbf aus. Züge der Linie S8 fallen zwischen Meckesheim und Waibstadt aus.</p><p>🚍&nbsp;<strong>Alternative:</strong> Ein Ersatzverkehr mit Bussen ist eingerichtet.</p><p>🚳 Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nicht möglich.</p><p>Aufgrund der Kurzfristigkeit der Maßnahme und einer eingeschränkten Verfügbarkeit von Bussen, verkehren die Busse im Pendelverkehr, ohne festen Fahrplan.</p><p>🚏Bitte beachten Sie, dass die Busse nicht immer unmittelbar am Bahnhof halten können</p><p>Bitte rechnen Sie für die Dauer auf jeden Fall&nbsp;<strong>mehr Reisezeit</strong>&nbsp;ein.&nbsp;</p><p>Informieren Sie sich kurz vor der Fahrt über Ihren Zug im DB Navigator oder unter www.bahn.de.</p><p>In der Reiseauskunft werden Ihnen alternative Verbindungen angezeigt.</p><p>Zusätzlich finden Sie uns auch unter @region_mitte auf X (ehemals Twitter).</p><p>Für die Ihnen entstehenden Unannehmlichkeiten bitten wir um Entschuldigung und hoffen auf Ihr Verständnis.</p><p><strong>DB Regio AG, Region Mitte</strong></p>",
+      "durationBegin": "22.12.2026",
+      "durationEnd": "23.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/ebfa9fc1-b0af-4b7b-b6b6-cb852e2637f7",
+      "images": [],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN",
+        "REGIONAL"
+      ],
+      "states": [
+        "BW"
+      ],
+      "lines": [
+        {
+          "name": "RE 7",
+          "filterName": "RE 7 Rhein-Neckar",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "S 7",
+          "filterName": "S 7 Rhein-Neckar",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 8",
+          "filterName": "S 8 Rhein-Neckar",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "22.12.2026 14:01",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/fbaec387-eeeb-48bb-8d51-2ba0a310a723",
+      "magnoliaPath": "/aktuell/mitte/no_service_technical_problem_railway_section"
     },
     {
       "id": "e80f30e3-0670-470d-bd43-8c6e743dce6a",
@@ -2122,6 +2264,97 @@
       "magnoliaPath": "/aktuell/fernverkehr-ag/massive_impairment_technical_problem_railway_section13"
     },
     {
+      "id": "10611b12-30e3-4d34-87bb-f44b70af5a23",
+      "disruptionId": "e9298f93-a29d-4d74-9770-6497d04cf4f3",
+      "author": "FERNVERKEHR_AG",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Reparatur an der Oberleitung"
+      },
+      "headline": "Beeinträchtigung zwischen Köln und Düsseldorf",
+      "summary": "Aufgrund einer Reparatur an der Oberleitung zwischen Leverkusen und Düsseldorf kommt es derzeit zu Beeinträchtigungen im Fernverkehr der Deutschen Bahn. Dadurch kommt es zu Umleitungen und Verspätungen.\n",
+      "text": "<strong><strong>Betroffen sind folgende Verbindungen im Fernverkehr:</strong></strong><ul><li>Alle ICE und IC Züge werden von Köln in Fahrtrichtung Düsseldorf umgeleitet und verspäten sich dadurch um etwa 15 Minuten.</li><li>Die Züge der Fahrtrichtung von Düsseldorf in Richtung Köln sind hiervon nicht betroffen.</li></ul><p>Unser Personal vor Ort arbeitet unter Hochdruck an der Beseitigung der Störung. Sobald uns neue Informationen vorliegen, werden wir Sie an dieser Stelle auf dem Laufenden halten.&nbsp;</p><p>Bitte informieren Sie sich nochmals vor Reiseantritt über Ihre Verbindung auf bahn.de, im DB Navigator&nbsp;oder bei der telefonischen Reiseauskunft 030/2970.</p>",
+      "durationBegin": "22.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/e9298f93-a29d-4d74-9770-6497d04cf4f3",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/db_fernverkehr/2026-12-22/3635864a-5308-4c5e-b7a5-21dac67a82cdst%25C3%25B6rungskarte_20261222-180934.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/db_fernverkehr/2026-12-22/3635864a-5308-4c5e-b7a5-21dac67a82cdst%25C3%25B6rungskarte_20261222-180934.png",
+          "info": "",
+          "alt": "Störungskarte 22.12.2026 18:09:34",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "LONG_DISTANCE"
+      ],
+      "states": [
+        "NW"
+      ],
+      "lines": [
+        {
+          "name": "ICE/IC",
+          "filterName": "",
+          "property": "LONG_DISTANCE"
+        }
+      ],
+      "lastModified": "22.12.2026 18:13",
+      "expand": false,
+      "topDisruption": false,
+      "detailPagePath": "/service/fahrplaene/10611b12-30e3-4d34-87bb-f44b70af5a23",
+      "magnoliaPath": "/aktuell/fernverkehr-ag/impairment_technical_problem_railway_section"
+    },
+    {
+      "id": "48b1d2ea-a759-4cef-bd84-3781053bbd74",
+      "disruptionId": "be315456-3d94-4067-949f-bc0206182cf5",
+      "author": "S_BAHN_RM",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Reparatur an der Weiche"
+      },
+      "headline": "Verspätungen und Umleitungen zwischen Rüsselsheim - Frankfurt(M) Flughafen Regionalbf",
+      "summary": "Bei der S-Bahn Rhein-Main und im Regionalverkehr der Deutschen Bahn in Hessen kommt es zu Einschränkungen.",
+      "text": "<strong>🚆 Betroffene Linien:</strong><ul><li>RE2: Frankfurt(Main)Hbf - Mainz Hbf - Bingen Hbf - Koblenz Hbf</li><li>S8: Wiesbaden Hbf - Mainz Hbf - Frankfurt Flughafen Regionalbahnhof - Frankfurt Hbf (tief) - Offenbach(Main)Ost (- Hanau Hbf)</li><li>S9: Wiesbaden Hbf - Mainz Kastel - Frankfurt Flughafen Regionalbahnhof - Frankfurt Hbf (tief) - Offenbach(Main)Ost - Hanau Hbf</li></ul><p></p><strong>🗓️ Zeitraum:</strong><ul><li>Über die Dauer der Beeinträchtigung liegen uns leider noch keine Informationen vor.</li></ul><p></p><strong>⚠️ Beeinträchtigungen / 🔀Abweichender Linienverlauf:</strong><ul><li>Die S9 wird in beiden Richtungen zwischen Frankfurt Hbf (tief) - Mainz-Kastel umgeleitet und fährt wie die S1, unter anderem über Frankfurt-Höchst und Hochheim(Main). Die Halte zwischen Frankfurt-Niederrad - Mainz-Bischofsheim entfallen.</li><li>Es kann auch zu kurzfristigen Teilausfällen kommen.</li></ul><p></p><strong>↪️ Empfehlung:</strong><ul><li>Nutzen Sie für die entfallenden Halte die S8 und die übrigen Züge des Regionalverkehrs.</li></ul><p></p><p>Bitte informieren Sie sich kurz vor Abfahrt Ihrer Fahrt über die aktuelle&nbsp;Betriebslage unter bahn.de oder in der DB Navigator-App.</p><p>Achten Sie bitte auch auf die Ansagen und Anzeigen an den Stationen&nbsp;und Zügen.&nbsp;</p><p></p><p>📞 Telefonisch erreichen Sie den Kundendialog in Hessen unter:</p><p><strong>069 244-45710</strong></p>",
+      "durationBegin": "22.12.2026",
+      "durationEnd": "22.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/be315456-3d94-4067-949f-bc0206182cf5",
+      "images": [],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN",
+        "REGIONAL"
+      ],
+      "states": [
+        "HE"
+      ],
+      "lines": [
+        {
+          "name": "RE 2",
+          "filterName": "RE 2",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "S 8",
+          "filterName": "S 8 Rhein-Main",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 9",
+          "filterName": "S 9 Rhein-Main",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "22.12.2026 18:07",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/48b1d2ea-a759-4cef-bd84-3781053bbd74",
+      "magnoliaPath": "/aktuell/hessen/impairment_technical_problem_railway_section"
+    },
+    {
       "id": "f0b041c5-94af-4f8b-9513-7e9907be9f01",
       "disruptionId": "0e6ab07b-73fb-4640-a188-19d8ddf38365",
       "author": "DEUTSCHE_BAHN",
@@ -2491,6 +2724,149 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/edfc7706-dace-4d32-90be-097f687506e5",
       "magnoliaPath": "/aktuell/bayern/impairment_construction6"
+    },
+    {
+      "id": "e94c765f-0fe4-4f1b-9b17-286313bea580",
+      "disruptionId": "0ce63edb-b070-4464-8089-fa0fc291b573",
+      "author": "S_BAHN_HH",
+      "cause": {
+        "category": "technical_problem_railway_section",
+        "label": "Technischer Defekt an einem Bahnübergang"
+      },
+      "headline": "Die S5 mit Start / Ziel Buxtehude fährt derzeit erst ab / nur bis Neugraben.",
+      "summary": "Derzeit fährt die S5 mit Start beziehungsweise Ziel in Buxtehude nur bis beziehungsweise erst ab Neugraben.  Grund: Störung am Bahnübergang.",
+      "text": "<p></p>",
+      "durationBegin": "22.12.2026",
+      "durationEnd": "22.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/0ce63edb-b070-4464-8089-fa0fc291b573",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://geofox.de/web/de/connections?anyHandicap=5&extraFare=0",
+          "label": "Barrierefreie Verbindungssuche in der Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://www.hvv.de/de/fahrplanauskunft-47242",
+          "label": "Verbindungssuche in der Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "HH"
+      ],
+      "lines": [
+        {
+          "name": "S 3",
+          "filterName": "S 3 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 5",
+          "filterName": "S 5 Hamburg",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "22.12.2026 19:00",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/e94c765f-0fe4-4f1b-9b17-286313bea580",
+      "magnoliaPath": "/aktuell/nord/reduced_service_technical_problem_railway_section3"
+    },
+    {
+      "id": "752a676d-b8e4-476e-979c-427768d25f13",
+      "disruptionId": "824f2393-9e80-4d83-ab11-c4a280fcd190",
+      "author": "REGIO_NORDOST",
+      "cause": {
+        "category": "other_cause",
+        "label": "Kurzfristiger Personalausfall"
+      },
+      "headline": "RB23: Information ",
+      "summary": "Ausfall RB18840 von Swinoujscie Centrum bis Seebad Heringsdorf . Grund: Kurzfristige Krankmeldung. Ein Bus-Ersatzverkehr ist eingerichtet.",
+      "text": "<p></p>",
+      "durationBegin": "22.12.2026",
+      "durationEnd": "22.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/824f2393-9e80-4d83-ab11-c4a280fcd190",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.bahn.de/",
+          "label": "Reiseauskunft bahn.de",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "MV"
+      ],
+      "lines": [
+        {
+          "name": "RB 23",
+          "filterName": "RB 23",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "22.12.2026 18:52",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/752a676d-b8e4-476e-979c-427768d25f13",
+      "magnoliaPath": "/aktuell/nordost/reduced_service_other_cause1"
+    },
+    {
+      "id": "aee323ab-9281-4403-9004-2d513a7a0cb3",
+      "disruptionId": "ef6cf0d3-cb6f-454c-8d14-1a14763a11a7",
+      "author": "REGIO_NORDOST",
+      "cause": {
+        "category": "other_cause",
+        "label": "Kurzfristige Erkrankung von Personal"
+      },
+      "headline": "RB23: Information ",
+      "summary": "Ausfall RB18837 von Seebad Heringsdorf bis Swinoujscie Centrum . Grund: Kurzfristige Krankmeldung. Ein Bus-Ersatzverkehr ist eingerichtet.",
+      "text": "<p></p>",
+      "durationBegin": "22.12.2026",
+      "durationEnd": "22.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/ef6cf0d3-cb6f-454c-8d14-1a14763a11a7",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://www.bahn.de/",
+          "label": "Reiseauskunft bahn.de",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "MV"
+      ],
+      "lines": [
+        {
+          "name": "RB 23",
+          "filterName": "RB 23",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "22.12.2026 18:47",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/aee323ab-9281-4403-9004-2d513a7a0cb3",
+      "magnoliaPath": "/aktuell/nordost/reduced_service_other_cause0"
     },
     {
       "id": "9b62cbb0-7dae-4396-9479-881941a33cac",
