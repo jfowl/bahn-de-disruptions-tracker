@@ -53,9 +53,10 @@
           "property": "LONG_DISTANCE"
         }
       ],
-      "lastModified": "20.12.2026 21:15",
+      "lastModified": "23.12.2026 21:10",
       "expand": true,
       "topDisruption": false,
+      "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/6619689d-fcdb-493c-b658-7d6fc0723194",
       "magnoliaPath": "/aktuell/fernverkehr-ag/stop_moved_accident"
     },
@@ -234,6 +235,95 @@
       "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/5b87f029-c245-4e5f-8e1d-fcf062c0a8a2",
       "magnoliaPath": "/aktuell/nord/unknown_effect_technical_problem_other1"
+    },
+    {
+      "id": "23c2bc1c-6e12-40d5-acca-35c3318c9965",
+      "disruptionId": "53602109-2d3a-409d-9a99-c1b3bc1648cc",
+      "author": "REGIO_NORD",
+      "cause": {
+        "category": "medical_emergency",
+        "label": "Notarzteinsatz auf der Strecke"
+      },
+      "headline": "Beeinträchtigungen zwischen Poggenhagen und Hannover Hbf aufgehoben",
+      "summary": "Der Notarzteinsatz im Bahnhof Wunstorf ist beendet. Die Strecke zwischen Poggenhagen und Hannover Hbf ist wieder befahrbar. In der Folge kann es noch zu Verspätungen und (Teil-)Ausfällen kommen.",
+      "text": "<p><strong>Betroffene Linien:&nbsp;</strong></p><ul><li>RE 1 (Norddeich(Mole) – Bremen Hbf – Hannover Hbf): Die Züge verkehren auf dem regulären Fahrweg</li><li>RE 8 (Bremerhaven-Lehe – Hannover Hbf): Die Züge verkehren auf dem regulären Fahrweg</li></ul><p></p><p>Der Ersatzverkehr mit Bussen zwischen Hannover Hbf und Poggenhagen wird sukzessiv eingestellt.</p><p>Informationen zu der örtlichen Lage der jeweiligen Ersatzhaltestellen finden Sie unter bahnhof.de.&nbsp;</p><p>Bitte informieren Sie sich weiterhin unmittelbar vor Reiseantritt über Ihre Reiseverbindung in der Reiseauskunft unter bahn.de, in der App DB Navigator oder beim regionalen Kundendialog unter 0511 45901645.</p><p>Bei Verspätungen und Zugausfällen informieren Sie sich bitte über Ihre gesetzlichen Ansprüche auf bahn.de/fahrgastrechte.&nbsp;</p><p>Bei entstehenden Reisezeitverlängerungen bedanken wir uns für Ihre Geduld.&nbsp;</p>",
+      "durationBegin": "23.12.2026",
+      "durationEnd": "23.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/53602109-2d3a-409d-9a99-c1b3bc1648cc",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-23/288433bf-9caa-428f-9de9-d1ea7e42110cst%25C3%25B6rungskarte_20261223-201531.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-23/288433bf-9caa-428f-9de9-d1ea7e42110cst%25C3%25B6rungskarte_20261223-201531.png",
+          "info": "",
+          "alt": "Störungskarte 23.12.2026 20:15:31",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-23/ea43b6bb-3ff9-473f-b014-1c76df7bb58bst%25C3%25B6rungskarte_20261223-195421.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-23/ea43b6bb-3ff9-473f-b014-1c76df7bb58bst%25C3%25B6rungskarte_20261223-195421.png",
+          "info": "",
+          "alt": "Störungskarte 23.12.2026 19:54:21",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://bahn.de",
+          "label": "bahn.de",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://www.bahnhof.de",
+          "label": "Lageplan des Ersatzverkehrs  ",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://www.bahn.de/service/mobile/db-navigator",
+          "label": "App DB Navigator ",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://regional.bahn.de/regionen/niedersachsen-bremen/services/ran_kontakt",
+          "label": "Regionaler Kundendialog Niedersachsen und Bremen ",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://www.bahn.de/service/buchung/fahrgastrechte",
+          "label": "bahn.de/fahrgastrechte ",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "HB",
+        "NI"
+      ],
+      "lines": [
+        {
+          "name": "RE 1",
+          "filterName": "RE 1",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "RE 8",
+          "filterName": "RE 8",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "23.12.2026 23:08",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/23c2bc1c-6e12-40d5-acca-35c3318c9965",
+      "magnoliaPath": "/aktuell/nord/massive_impairment_medical_emergency"
     },
     {
       "id": "e832109c-11f8-4e4a-b87f-1397f2a317a7",
@@ -3474,51 +3564,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/a484319e-cc1b-4667-96e3-d4d556d64ad2",
       "magnoliaPath": "/aktuell/suedost/additional_service_technical_problem_railway_section"
-    },
-    {
-      "id": "e5addd3f-90a4-4cd1-88ca-541e06044cd1",
-      "disruptionId": "3e0d8259-bfcf-46df-8839-4147ca5bdb55",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an der Strecke"
-      },
-      "headline": "S3 Deisenhofen: Reparatur an der Strecke",
-      "summary": "Im Bereich Deisenhofen kommt es zu Verspätungen von bis zu 10 Minuten.",
-      "text": "<p>Der Grund hierfür ist eine Reparatur an der Strecke.</p>",
-      "durationBegin": "23.12.2026",
-      "durationEnd": "23.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/3e0d8259-bfcf-46df-8839-4147ca5bdb55",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-23/fff55960-b10d-498d-821b-9cd0dad4401est%25C3%25B6rungskarte_20261223-162835.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-23/fff55960-b10d-498d-821b-9cd0dad4401est%25C3%25B6rungskarte_20261223-162835.png",
-          "info": "",
-          "alt": "Störungskarte 23.12.2026 16:28:35",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "S 3",
-          "filterName": "S 3 München",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "23.12.2026 18:02",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/e5addd3f-90a4-4cd1-88ca-541e06044cd1",
-      "magnoliaPath": "/aktuell/bayern/significant_delays_technical_problem_railway_section2"
     },
     {
       "id": "d4b7557c-e079-4291-b392-69f987b04de2",
