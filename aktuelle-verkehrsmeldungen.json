@@ -409,51 +409,6 @@
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
     },
     {
-      "id": "0b15f198-b569-479f-a45f-0ad140d9c97b",
-      "disruptionId": "6052363a-6216-4857-8c68-f130c18e2971",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an der Weiche"
-      },
-      "headline": "S 1 Oberschleißheim ↔ Neufahrn: Reparatur an einer Weiche",
-      "summary": "Der Zugverkehr zwischen Oberschleißheim und Neufahrn wird wieder aufgenommen.",
-      "text": "<p>Der Ersatzverkehr läuft mit 22:20 Uhr aus.</p><p>Es kommt noch zu Folgeverspätungen von bis zu 10 Minuten.</p><p>Die Reparatur an einer Weiche ist beendet.</p>",
-      "durationBegin": "25.12.2026",
-      "durationEnd": "25.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/6052363a-6216-4857-8c68-f130c18e2971",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-25/c8034cfa-108f-4566-855d-cbf1912816b1st%25C3%25B6rungskarte_20261225-220947.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-25/c8034cfa-108f-4566-855d-cbf1912816b1st%25C3%25B6rungskarte_20261225-220947.png",
-          "info": "",
-          "alt": "Störungskarte 25.12.2026 22:09:47",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "S 1",
-          "filterName": "S 1 München",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "25.12.2026 22:11",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/0b15f198-b569-479f-a45f-0ad140d9c97b",
-      "magnoliaPath": "/aktuell/bayern/no_service_technical_problem_railway_section5"
-    },
-    {
       "id": "10ed407b-e1f7-4728-8c16-d12377a6b006",
       "disruptionId": "86897c6e-0e84-46f0-82b4-bf6882c9ca88",
       "author": "S_BAHN_MUC",
@@ -2761,6 +2716,50 @@
       "magnoliaPath": "/aktuell/bayern/reduced_service_construction"
     },
     {
+      "id": "e2163fc7-fdc3-4095-8ce9-583b813b9ba5",
+      "disruptionId": "18ed2552-0b74-401b-bfdb-8f278230c871",
+      "author": "REGIO_SUEDOST",
+      "cause": {
+        "category": "construction",
+        "label": "Bauarbeiten"
+      },
+      "headline": "Dresden-Klotzsche ⇄ Dresden-Neustadt - Haltausfälle",
+      "summary": "📅 Montag, 04.01.2027, 22:00 Uhr bis Dienstag, 05.01.2027, 23:59 Uhr",
+      "text": "<p>🚉 <strong>Linie:</strong></p><ul><li>S2 Pirna – Dresden Hbf – Dresden Flughafen</li></ul><p>❌&nbsp;<strong>Einschränkungen:</strong> Die Züge werden zwischen Dresden Mitte und Dresden Grenzstraße ohne Halt umgeleitet.</p><p>↪️<strong>&nbsp;Alternative:</strong> Nutzen Sie bitte die Züge der S1, S8 oder Straßenbahnlinien um zu den Haltestellen Dresden-Klotzsche, Dresden Industriegelände oder Dresden-Neustadt zu kommen.</p><p>Um keine kurzfristigen Änderungen zu verpassen, informieren Sie sich bitte unmittelbar vor Fahrtantritt in den digitalen Reiseauskunftsmedien unter bahn.de oder in der App DB Navigator.</p><p>🚳 Die Mitnahme von Fahrrädern ist in den Bussen aus Platzgründen nur begrenzt möglich.</p>",
+      "durationBegin": "04.01.2027",
+      "durationEnd": "05.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/18ed2552-0b74-401b-bfdb-8f278230c871",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2026-12-25/b76d70ac-f2d0-4562-a0d5-5f8ce5023c12st%25C3%25B6rungskarte_20261225-233012.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2026-12-25/b76d70ac-f2d0-4562-a0d5-5f8ce5023c12st%25C3%25B6rungskarte_20261225-233012.png",
+          "info": "",
+          "alt": "Störungskarte 25.12.2026 23:30:12",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "SN"
+      ],
+      "lines": [
+        {
+          "name": "S 2",
+          "filterName": "S 2 Dresden",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "25.12.2026 23:32",
+      "expand": false,
+      "topDisruption": false,
+      "detailPagePath": "/service/fahrplaene/e2163fc7-fdc3-4095-8ce9-583b813b9ba5",
+      "magnoliaPath": "/aktuell/suedost/stop_moved_construction"
+    },
+    {
       "id": "4eea042b-adca-4dd3-88ff-8549819cfe55",
       "disruptionId": "0b7be4bc-3456-4ec9-a98c-e483d2d99157",
       "author": "S_BAHN_MUC",
@@ -2810,50 +2809,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/4eea042b-adca-4dd3-88ff-8549819cfe55",
       "magnoliaPath": "/aktuell/bayern/stop_moved_construction0"
-    },
-    {
-      "id": "2089374f-7c5b-4bf3-be27-b54d1d9ed680",
-      "disruptionId": "b3b334d9-1ed2-42dc-9c7a-3ac94bee158b",
-      "author": "DEUTSCHE_BAHN",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Achtung!",
-      "summary": "Geänderte Abfahrzeiten",
-      "text": "<p>Achtung: geänderte Abfahrtszeiten auf dem MEX 13 ab 21.12. Bitte beachten Sie die Ersatzfahrpläne auf https://www.arverio-bw.de/unterwegs-mit-arverio/fahrplanabweichungen</p><p></p>",
-      "durationBegin": "21.12.2026",
-      "durationEnd": "26.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/b3b334d9-1ed2-42dc-9c7a-3ac94bee158b",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://www.arverio-bw.de/unterwegs-mit-arverio/fahrplanabweichungen",
-          "label": "https://www.arverio-bw.de/unterwegs-mit-arverio/fahrplanabweichungen",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "LONG_DISTANCE"
-      ],
-      "states": [
-        "BW"
-      ],
-      "lines": [
-        {
-          "name": "ICE/IC",
-          "filterName": "",
-          "property": "LONG_DISTANCE"
-        }
-      ],
-      "lastModified": "18.12.2026 22:09",
-      "expand": true,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/2089374f-7c5b-4bf3-be27-b54d1d9ed680",
-      "magnoliaPath": "/aktuell/modified_service_construction2"
     },
     {
       "id": "436962d5-9cd8-4e2f-a11a-d956151945b6",
