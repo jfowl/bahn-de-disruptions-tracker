@@ -272,102 +272,6 @@
       "magnoliaPath": "/aktuell/nord/massive_impairment_technical_problem_railway_section4"
     },
     {
-      "id": "d2013083-a4a2-4200-910e-9d2afa400ca9",
-      "disruptionId": "743a6585-e9b4-4ddd-9980-475dc6afbd84",
-      "author": "REGIO_NORD",
-      "cause": {
-        "category": "police_activity",
-        "label": "Behördliche Maßnahme"
-      },
-      "headline": "Aufgrund einer behördlichen Maßnahme im Bereich Kiel-Meimersdorf kommt es aktuell zu Verspätungen von bis zu 20 Minuten. Bitte Reiseverbindung vor Fahrtantritt prüfen.",
-      "summary": "Aufgrund einer behördlichen Maßnahme im Bereich Kiel-Meimersdorf kommt es aktuell zu Verspätungen von bis zu 20 Minuten. Bitte Reiseverbindung vor Fahrtantritt prüfen.",
-      "text": "<p>Aufgrund einer behördlichen Maßnahme im Bereich Kiel-Meimersdorf kommt es aktuell zu Verspätungen von bis zu 20 Minuten. Bitte Reiseverbindung vor Fahrtantritt prüfen.</p>",
-      "durationBegin": "27.12.2026",
-      "durationEnd": "27.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/743a6585-e9b4-4ddd-9980-475dc6afbd84",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-27/54c77611-aca9-475a-b8e1-4a726f469a8cst%25C3%25B6rungskarte_20261227-170714.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-27/54c77611-aca9-475a-b8e1-4a726f469a8cst%25C3%25B6rungskarte_20261227-170714.png",
-          "info": "",
-          "alt": "Störungskarte 27.12.2026 17:07:14",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "HH",
-        "SH"
-      ],
-      "lines": [
-        {
-          "name": "RE 7",
-          "filterName": "RE 7",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 70",
-          "filterName": "RE 70",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "27.12.2026 17:08",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/d2013083-a4a2-4200-910e-9d2afa400ca9",
-      "magnoliaPath": "/aktuell/nord/impairment_police_activity1"
-    },
-    {
-      "id": "724bb2fa-f11a-44ba-aa30-514380cd532a",
-      "disruptionId": "3b4e4ce1-625c-4279-b2d0-d8014a633d81",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an der Weiche"
-      },
-      "headline": "RE7 Reparatur an einer Weiche zwischen Brand Tropical Islands und Halbe: Information ",
-      "summary": "Ausfall der Züge der RE7 zwischen Halbe und Brand Tropical Islands (und Gegenrichtung) bis vsl. 20 Uhr. Grund: Reparatur an einer Weiche. Ein Ersatzverkehr mit Bussen ist eingerichtet. In Brand Tropical Islands besteht die Anschlussmöglichkeit zum Ersatzverkehr von und nach Calau.",
-      "text": "<p></p>",
-      "durationBegin": "27.12.2026",
-      "durationEnd": "27.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/3b4e4ce1-625c-4279-b2d0-d8014a633d81",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://www.bahn.de/",
-          "label": "Reiseauskunft bahn.de",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BB",
-        "BE"
-      ],
-      "lines": [
-        {
-          "name": "RE 7",
-          "filterName": "RE 7",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "27.12.2026 11:06",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/724bb2fa-f11a-44ba-aa30-514380cd532a",
-      "magnoliaPath": "/aktuell/nordost/reduced_service_technical_problem_railway_section"
-    },
-    {
       "id": "ecc51872-80bf-485d-a759-164a6452cc22",
       "disruptionId": "d42da186-6007-4b7b-8231-f12602e37f3a",
       "author": "S_BAHN_HH",
@@ -503,6 +407,51 @@
       "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/29be079d-dfea-41ee-aa33-c2b1ddcc0220",
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
+    },
+    {
+      "id": "abcf66fd-932b-4f2d-a23f-aad27b77321c",
+      "disruptionId": "3cf3e427-50fa-4409-b3db-7c3d4c903684",
+      "author": "S_BAHN_RM",
+      "cause": {
+        "category": "technical_problem_vehicle",
+        "label": "Technische Störung am Zug"
+      },
+      "headline": "Zugausfälle zwischen Friedrichsdorf(Taunus) - Friedberg(Hess)",
+      "summary": "Im Regionalverkehr der Deutschen Bahn in Hessen kommt es zu Einschränkungen.",
+      "text": "<strong>🚆 Betroffene Linie:</strong><ul><li>RB16: Friedberg(Hess) - Friedrichsdorf(Taunus) ( - Bad Homburg)</li></ul><p></p><strong>🗓️ Zeitraum:</strong><ul><li>Mo., 28. Dezember von 5:00 Uhr bis voraussichtlich 13:00 Uhr</li></ul><p></p><strong>⚠️ Beeinträchtigung:</strong><ul><li>Auf der RB16 ist kein Betrieb möglich.</li></ul><p></p><strong>🚍 Ersatzverkehr:</strong><ul><li>Wir haben für Sie einen Ersatzverkehr mit 4 Bussen der Firma Holiday Reisen zwischen Friedrichsdorf(Taunus) und Friedberg(Hess) eingerichtet.</li><li>Beachten Sie, dass eine Fahrradmitnahme im Bus nicht möglich ist.</li></ul><p></p><p>Bitte informieren Sie sich kurz vor Abfahrt Ihrer Fahrt über die aktuelle&nbsp;Betriebslage unter bahn.de oder in der DB Navigator-App.</p><p>Achten Sie bitte auch auf die Ansagen und Anzeigen an den Stationen&nbsp;und Zügen.&nbsp;</p><p></p><p>📞 Telefonisch erreichen Sie den Kundendialog in Hessen unter:</p><p><strong>069 244-45710</strong></p>",
+      "durationBegin": "28.12.2026",
+      "durationEnd": "28.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/3cf3e427-50fa-4409-b3db-7c3d4c903684",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-27/ab44dddd-c0d5-41f3-934d-002540898806st%25C3%25B6rungskarte_20261227-200132.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-27/ab44dddd-c0d5-41f3-934d-002540898806st%25C3%25B6rungskarte_20261227-200132.png",
+          "info": "",
+          "alt": "Störungskarte 27.12.2026 20:01:32",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "HE"
+      ],
+      "lines": [
+        {
+          "name": "RB 16",
+          "filterName": "RB 16",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "27.12.2026 20:17",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/abcf66fd-932b-4f2d-a23f-aad27b77321c",
+      "magnoliaPath": "/aktuell/hessen/no_service_technical_problem_vehicle"
     },
     {
       "id": "10ed407b-e1f7-4728-8c16-d12377a6b006",
