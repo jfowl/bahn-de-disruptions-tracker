@@ -64,8 +64,8 @@
       "mapHref": "https://karte.bahn.de/detail/22b30290-ddd4-4ce7-9807-3fdfd8953edd",
       "images": [
         {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-25/449c4644-64b5-4149-b560-d5fa713ff670st%25C3%25B6rungskarte_20261225-201115.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-25/449c4644-64b5-4149-b560-d5fa713ff670st%25C3%25B6rungskarte_20261225-201115.png",
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-28/befe9e0b-e0ab-4fa3-93b5-f2a2f1e6def8st%25C3%25B6rungskarte_20261225-201115.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-28/befe9e0b-e0ab-4fa3-93b5-f2a2f1e6def8st%25C3%25B6rungskarte_20261225-201115.png",
           "info": "",
           "alt": "Störungskarte 25.12.2026 20:11:15",
           "openInNewTab": true
@@ -74,14 +74,8 @@
       "downloads": [],
       "links": [
         {
-          "href": "https://db.info/",
-          "label": "Lageplan des Ersatzverkehrs",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://www.bahn.de/service/buchung/fahrgastrechte",
-          "label": "bahn.de/fahrgastrechte ",
+          "href": "https://bahn.de",
+          "label": "bahn.de",
           "info": "",
           "openInNewTab": true
         },
@@ -98,8 +92,14 @@
           "openInNewTab": true
         },
         {
-          "href": "https://bahn.de",
-          "label": "bahn.de",
+          "href": "https://db.info/",
+          "label": "Lageplan des Ersatzverkehrs",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://www.bahn.de/service/buchung/fahrgastrechte",
+          "label": "bahn.de/fahrgastrechte ",
           "info": "",
           "openInNewTab": true
         }
@@ -114,12 +114,17 @@
       ],
       "lines": [
         {
+          "name": "Bus RB38",
+          "filterName": "Bus RB38",
+          "property": "REGIONAL"
+        },
+        {
           "name": "RB 38",
           "filterName": "RB 38",
           "property": "REGIONAL"
         }
       ],
-      "lastModified": "25.12.2026 21:08",
+      "lastModified": "28.12.2026 13:33",
       "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
@@ -127,100 +132,37 @@
       "magnoliaPath": "/aktuell/nord/massive_impairment_technical_problem_railway_section"
     },
     {
-      "id": "4067fda6-5dfe-472f-ac95-8c340ec8d5b7",
-      "disruptionId": "27f440e8-d696-4244-8cfb-6b617ecedf94",
-      "author": "REGIO_NORDOST",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Einschränkungen auf der Strecke"
-      },
-      "headline": "RB20, RB32 und RE5: Information ",
-      "summary": "Auf der Linie RE5, RB32 und RB20 kommt es aktuell zu Verspätungen, Ausfällen und Umleitungen. Grund: Personalausfall beim Infrastrukturbetreiber. Bitte informieren Sie sich vor Fahrtantritt unter www.bahn.de/verkehrslagekarte und www.bahn.de.",
-      "text": "<p>Die Züge der Linie RE5 verkehren aus Richtung Berlin bis Berlin Gesundbrunnen und aus Richtung Rostock bis Löwenberg(Mark). Ein Busnotverkehr verkehrt zwischen Löwenberg(Mark) und Oranienburg, nutzen von/bis Oranienburg die S-Bahn.</p><p>Die Züge der Line RB32 enden und beginnen in Berlin-Lichtenberg.</p><p>Die Züge der Linie RB20 enden und beginnen in Hohen Neuendorf West.</p>",
-      "durationBegin": "28.12.2026",
-      "durationEnd": "28.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/27f440e8-d696-4244-8cfb-6b617ecedf94",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://www.bahn.de/",
-          "label": "Reiseauskunft bahn.de",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://verkehrslage.db.info/de/detail/27f440e8-d696-4244-8cfb-6b617ecedf94?f=0!my6gb4w0!mygge3jz!1!1!1!0!ln!2cwfko!bfgy8b",
-          "label": "www.bahn.de/verkehrslagekarte",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BB",
-        "BE",
-        "MV"
-      ],
-      "lines": [
-        {
-          "name": "RB 20",
-          "filterName": "RB 20",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 32",
-          "filterName": "RB 32",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 5",
-          "filterName": "RE 5",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "28.12.2026 07:27",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/4067fda6-5dfe-472f-ac95-8c340ec8d5b7",
-      "magnoliaPath": "/aktuell/nordost/impairment_technical_problem_railway_section"
-    },
-    {
-      "id": "5b87f029-c245-4e5f-8e1d-fcf062c0a8a2",
-      "disruptionId": "4e6e3071-26d5-49a0-b4e1-a3c6ea0d9bd1",
+      "id": "9b6bb99c-2315-431b-9d75-60430c99f268",
+      "disruptionId": "08c9bfdf-69df-44a5-aed3-2fbf6c298215",
       "author": "S_BAHN_HH",
       "cause": {
         "category": "technical_problem_other",
         "label": "Technischer Defekt am Bahnhof"
       },
-      "headline": "⚠️ Aktuell sind folgende Aufzüge im Netz der S-Bahn Hamburg außer Betrieb*:",
+      "headline": "⚠️ Aktuell sind folgende Aufzüge im Netz der S-Bahn Hamburg außer Betrieb*:\n\nFür die Übersicht bitte die Meldung aufklappen:",
       "summary": "Für die Übersicht bitte die Meldung aufklappen:",
-      "text": "<p>❌ Rothenburgsort =&gt; Voraussichtlich wieder in Betrieb ab: 08.01.2027</p><p></p><p>❌ Barmbek =&gt; Bis auf Weiteres außer Betrieb.</p><p></p><p>❌ Alte Wöhr=&gt; Bis auf Weiteres außer Betrieb.</p><p></p><p>❌ Stade =&gt; Beide Aufzüge Bis auf weiteres außer Betrieb.</p><p></p><p>❌ Landungsbrücken =&gt; Bis auf Weiteres außer Betrieb.</p><p></p><p>🚧 Reinbek =&gt; Beide Aufzüge werden vollständig erneuert. Wiederinbetriebnahme voraussichtlich Ende Dezember 2026.</p><p></p><p>🚧 Allermöhe =&gt; Aufzug wird vollständig erneuert. Wiederinbetriebnahme voraussichtlich Ende Februar 2027.</p><p></p><p>*In dieser Übersicht sind alle Aufzüge gelistet, welche für einen Zeitraum länger als 48h Stunden gestört sind. Der aktuelle Betriebsstatus aller Aufzüge kann jederzeit im Aufzugsplan des hvv unter hvv.de/aufzuege abgerufen werden.</p><p></p><p>Alternative, stufenfreie Verbindungen finden Sie auch jederzeit in der hvv-Fahrplanauskunft unter hvv.de sowie in der hvv App, Suchoption Rollstuhl / Kinderwagen.</p>",
-      "durationBegin": "02.10.2026",
-      "durationEnd": "28.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/4e6e3071-26d5-49a0-b4e1-a3c6ea0d9bd1",
+      "text": "<p>❌ Rothenburgsort =&gt; Voraussichtlich wieder in Betrieb ab: 08.01.2027</p><p></p><p>❌ Stade Aufzug B (Personenunterführung &lt;-&gt; Bahnsteig RE5 Ri. Cuxhaven - Gleis 1) =&gt;  Voraussichtlich wieder in Betrieb ab: 08.01.2027</p><p></p><p>❌ Buxtehude Aufzug A (Personenunterführung &lt;-&gt; Bahnsteig S5, RE5 Ri. Stade/Cuxhaven - Gleis 1) =&gt;  Voraussichtlich wieder in Betrieb ab: 08.01.2027</p><p></p><p>🚧 Reinbek =&gt; Beide Aufzüge werden vollständig erneuert. Wiederinbetriebnahme voraussichtlich Ende Dezember 2026.</p><p></p><p>🚧 Allermöhe =&gt; Aufzug wird vollständig erneuert. Wiederinbetriebnahme voraussichtlich Ende Februar 2027.</p><p></p><p>*In dieser Übersicht sind alle Aufzüge gelistet, welche für einen Zeitraum länger als 48h Stunden gestört sind. Der aktuelle Betriebsstatus aller Aufzüge kann jederzeit im Aufzugsplan des hvv unter hvv.de/aufzuege abgerufen werden.</p><p></p><p>Alternative, stufenfreie Verbindungen finden Sie auch jederzeit in der hvv-Fahrplanauskunft unter hvv.de sowie in der hvv App, Suchoption Rollstuhl / Kinderwagen.</p>",
+      "durationBegin": "28.12.2026",
+      "durationEnd": "08.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/08c9bfdf-69df-44a5-aed3-2fbf6c298215",
       "images": [],
       "downloads": [],
       "links": [
-        {
-          "href": "https://geofox.de/web/de/connections?anyHandicap=5&extraFare=0",
-          "label": "Barrierefreie Verbindungssuche in der hvv Fahrplanauskunft",
-          "info": "",
-          "openInNewTab": true
-        },
         {
           "href": "https://www.hvv.de/de/aufzuege",
           "label": "Aufzugsplan des hvv",
           "info": "",
           "openInNewTab": true
+        },
+        {
+          "href": "https://geofox.hvv.de/web/de/connections?clear=true&language=de",
+          "label": "Barrierefreie Verbindungssuche in der hvv Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
         }
       ],
       "properties": [
-        "SBAHN",
-        "REGIONAL"
+        "SBAHN"
       ],
       "states": [
         "HH",
@@ -228,21 +170,6 @@
         "NI"
       ],
       "lines": [
-        {
-          "name": "Bus S1EV",
-          "filterName": "Bus S1EV Hamburg",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "Bus S2EV",
-          "filterName": "Bus S2EV Hamburg",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "Bus S5EV",
-          "filterName": "Bus S5EV Hamburg",
-          "property": "REGIONAL"
-        },
         {
           "name": "S 1",
           "filterName": "S 1 Hamburg",
@@ -264,131 +191,11 @@
           "property": "SBAHN"
         }
       ],
-      "lastModified": "26.12.2026 15:35",
+      "lastModified": "28.12.2026 16:13",
       "expand": false,
       "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/5b87f029-c245-4e5f-8e1d-fcf062c0a8a2",
-      "magnoliaPath": "/aktuell/nord/unknown_effect_technical_problem_other1"
-    },
-    {
-      "id": "3a1a7abc-e939-46f1-9b08-6cb0f6f0ab75",
-      "disruptionId": "5c7e6336-ce7e-472a-b1b1-e2503b944d84",
-      "author": "REGIO_NORD",
-      "cause": {
-        "category": "police_activity",
-        "label": "Feuerwehreinsatz auf der Strecke"
-      },
-      "headline": "Feuerwehreinsatz auf der Strecke bei Soltau(Han) beendet",
-      "summary": "Feuerwehreinsatzes auf der Strecke bei Soltau(Han)beendet. Die Züge verkehren wieder auf ihrem gesamten Laufweg. In Folge der Störung kommt es noch zu Verspätungen und ggf. zu (Teil-)Ausfällen. ",
-      "text": "<p><strong>Betroffene Linien:&nbsp;</strong></p><ul><li>RB 37 (Bremen – Soltau – Uelzen): Die Züge verkehren wieder auf ihrem gesamten Laufweg. </li><li>RB 38 (Hannover – Soltau – Buchholz – (Hamburg-Harburg)): Die Züge verkehren wieder auf ihrem gesamten Laufweg. </li></ul><p>Bitte informieren Sie sich weiterhin unmittelbar vor Reiseantritt über Ihre Reiseverbindung in der Reiseauskunft unter bahn.de, in der App DB Navigator oder beim regionalen Kundendialog unter 0511 45901645.</p><p>Bei Verspätungen und Zugausfällen informieren Sie sich bitte über Ihre gesetzlichen Ansprüche auf bahn.de/fahrgastrechte.&nbsp;</p><p>Bei entstehenden Reisezeitverlängerungen bedanken wir uns für Ihre Geduld.&nbsp;</p>",
-      "durationBegin": "28.12.2026",
-      "durationEnd": "28.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/5c7e6336-ce7e-472a-b1b1-e2503b944d84",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://www.bahn.de/service/buchung/fahrgastrechte",
-          "label": "bahn.de/fahrgastrechte ",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://regional.bahn.de/regionen/niedersachsen-bremen/services/ran_kontakt",
-          "label": "Regionaler Kundendialog Niedersachsen und Bremen ",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://www.bahn.de/service/mobile/db-navigator",
-          "label": "App DB Navigator ",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://bahn.de",
-          "label": "bahn.de",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "HB",
-        "NI"
-      ],
-      "lines": [
-        {
-          "name": "Bus RB37",
-          "filterName": "Bus RB37",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 37",
-          "filterName": "RB 37",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 38",
-          "filterName": "RB 38",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "28.12.2026 08:24",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/3a1a7abc-e939-46f1-9b08-6cb0f6f0ab75",
-      "magnoliaPath": "/aktuell/nord/impairment_police_activity2"
-    },
-    {
-      "id": "1ed5ec88-03db-40e7-b8d0-bb4c883fbaec",
-      "disruptionId": "c9a31739-55d1-4b99-8b7b-7fc8b79b7cbc",
-      "author": "FERNVERKEHR_AG",
-      "cause": {
-        "category": "other_cause",
-        "label": "Kurzfristige Erkrankung von Personal"
-      },
-      "headline": "Beeinträchtigung zwischen Magdeburg und Leipzig",
-      "summary": "Aufgrund eines kurzfristigen Personalausfalles in Calbe (Saale) Ost kommt es derzeit zu Beeinträchtigungen im Fernverkehr der Deutschen Bahn zwischen Magdeburg und Leipzig. Die Züge zwischen Leipzig und Magdeburg werden über Bitterfeld und Dessau umgeleitet. Haltausfall Leipzig/Halle Flughafen, Halle (Saale) Hbf und Köthen.",
-      "text": "<strong><strong>Betroffen sind folgende Verbindungen im Fernverkehr:</strong></strong><ul><li>IC-/ICE-Züge zwischen Magdeburg und Leipzig</li></ul><p>Sobald uns neue Informationen vorliegen, werden wir Sie an dieser Stelle auf dem Laufenden halten.</p><p>Bitte informieren Sie sich nochmals vor Reiseantritt über Ihre Verbindung auf&nbsp;bahn.de, im&nbsp;DB Navigator&nbsp;oder bei der telefonischen Reiseauskunft 030/2970.</p>",
-      "durationBegin": "28.12.2026",
-      "durationEnd": "28.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/c9a31739-55d1-4b99-8b7b-7fc8b79b7cbc",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/db_fernverkehr/2026-12-28/3b943543-ed81-4943-a55c-4396c48060f8st%25C3%25B6rungskarte_20261228-064031.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/db_fernverkehr/2026-12-28/3b943543-ed81-4943-a55c-4396c48060f8st%25C3%25B6rungskarte_20261228-064031.png",
-          "info": "",
-          "alt": "Störungskarte 28.12.2026 06:40:31",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "LONG_DISTANCE"
-      ],
-      "states": [
-        "ST",
-        "SN"
-      ],
-      "lines": [
-        {
-          "name": "ICE/IC",
-          "filterName": "",
-          "property": "LONG_DISTANCE"
-        }
-      ],
-      "lastModified": "28.12.2026 07:08",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/1ed5ec88-03db-40e7-b8d0-bb4c883fbaec",
-      "magnoliaPath": "/aktuell/fernverkehr-ag/no_service_other_cause"
+      "detailPagePath": "/service/fahrplaene/9b6bb99c-2315-431b-9d75-60430c99f268",
+      "magnoliaPath": "/aktuell/nord/other_effect_technical_problem_other1"
     },
     {
       "id": "e832109c-11f8-4e4a-b87f-1397f2a317a7",
@@ -599,21 +406,28 @@
       },
       "headline": "Zugausfälle zwischen Friedrichsdorf(Taunus) - Friedberg(Hess)",
       "summary": "Im Regionalverkehr der Deutschen Bahn in Hessen kommt es zu Einschränkungen.",
-      "text": "<strong>🚆 Betroffene Linie:</strong><ul><li>RB16: Friedberg(Hess) - Friedrichsdorf(Taunus) ( - Bad Homburg)</li></ul><p></p><strong>🗓️ Zeitraum:</strong><ul><li>Mo., 28. Dezember bis voraussichtlich 13:00 Uhr</li></ul><p></p><strong>⚠️ Beeinträchtigung:</strong><ul><li>Auf der RB16 ist kein Betrieb möglich.</li></ul><p></p><strong>🚍 Ersatzverkehr:</strong><ul><li>Wir haben für Sie einen Ersatzverkehr mit 4 Bussen der Firma Holiday Reisen zwischen Friedrichsdorf(Taunus) und Friedberg(Hess) eingerichtet.</li><li>Beachten Sie, dass eine Fahrradmitnahme im Bus nicht möglich ist.</li></ul><p></p><p>Bitte informieren Sie sich kurz vor Abfahrt Ihrer Fahrt über die aktuelle&nbsp;Betriebslage unter bahn.de oder in der DB Navigator-App.</p><p>Achten Sie bitte auch auf die Ansagen und Anzeigen an den Stationen&nbsp;und Zügen.&nbsp;</p><p></p><p>📞 Telefonisch erreichen Sie den Kundendialog in Hessen unter:</p><p><strong>069 244-45710</strong></p>",
+      "text": "<strong>🚆 Betroffene Linie:</strong><ul><li>RB16: Friedberg(Hess) - Friedrichsdorf(Taunus) ( - Bad Homburg)</li></ul><p></p><strong>🗓️ Zeitraum:</strong><ul><li>Am 28. Dezember bis Betriebsschluss.</li></ul><p></p><strong>⚠️ Beeinträchtigung:</strong><ul><li>Auf der RB16 ist kein Betrieb möglich.</li></ul><p></p><strong>🚍 Ersatzverkehr:</strong><ul><li>Wir haben für Sie einen Ersatzverkehr mit 4 Bussen der Firma Holiday Reisen zwischen Friedrichsdorf(Taunus) und Friedberg(Hess) eingerichtet.</li></ul><p>Den Umgebungsplan zum Ersatzverkehr an Ihrer Station finden Sie auch auf www.dbinfo.de. Beachten Sie, dass eine Fahrradmitnahme im Bus nicht möglich ist.</p><p></p><p>Bitte informieren Sie sich kurz vor Abfahrt Ihrer Fahrt über die aktuelle&nbsp;Betriebslage unter bahn.de oder in der DB Navigator-App.</p><p>Achten Sie bitte auch auf die Ansagen und Anzeigen an den Stationen&nbsp;und Zügen.&nbsp;</p><p></p><p>📞 Telefonisch erreichen Sie den Kundendialog in Hessen unter:</p><p><strong>069 244-45710</strong></p>",
       "durationBegin": "28.12.2026",
       "durationEnd": "28.12.2026",
       "mapHref": "https://karte.bahn.de/detail/3cf3e427-50fa-4409-b3db-7c3d4c903684",
       "images": [
         {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-28/334a09a8-05be-4ed6-af15-093e49ee3752st%25C3%25B6rungskarte_20261227-200132.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-28/334a09a8-05be-4ed6-af15-093e49ee3752st%25C3%25B6rungskarte_20261227-200132.png",
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-28/d5640fc8-123e-41e3-8920-239a3faca754st%25C3%25B6rungskarte_20261227-200132.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_rheinmain/2026-12-28/d5640fc8-123e-41e3-8920-239a3faca754st%25C3%25B6rungskarte_20261227-200132.png",
           "info": "",
           "alt": "Störungskarte ",
           "openInNewTab": true
         }
       ],
       "downloads": [],
-      "links": [],
+      "links": [
+        {
+          "href": "https://www.dbinfo.de",
+          "label": "Umgebungsplan zum Ersatzverkehr an Ihrer Station",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
       "properties": [
         "REGIONAL"
       ],
@@ -627,7 +441,7 @@
           "property": "REGIONAL"
         }
       ],
-      "lastModified": "28.12.2026 05:56",
+      "lastModified": "28.12.2026 18:01",
       "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
@@ -2048,6 +1862,72 @@
       "magnoliaPath": "/aktuell/bayern/no_service_construction2"
     },
     {
+      "id": "77de61f2-7cef-4f3c-85f8-39304fb87987",
+      "disruptionId": "5fd099dd-0dd5-4d89-a84e-7ce9f0c4d2fd",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "police_activity",
+        "label": "Behördliche Maßnahme"
+      },
+      "headline": "S1 Moosach ↔ Feldmoching: Behördliche Maßnahme",
+      "summary": "Zwischen Moosach und Feldmoching sind keine Zugfahrten möglich.",
+      "text": "<p>Die S-Bahnen wenden in Moosach und Feldmoching.</p><p>Wir haben für Sie einen Ersatzverkehr mit Großraumtaxis zwischen Moosach und Feldmoching und Feldmoching eingerichtet. Bitte nutzen Sie nur die Fahrzeuge mit speziell gekennzeichneter \"Ersatzverkehr\" Beschilderung.</p><p>Es kommt zu Verspätungen und Umleitungen. In Richtung Fasanerie nutzen Sie bitte, die U2 bis Feldmoching und dann den Ersatzverkehr. Ziel Flughafen nutzen Sie bitte die S8 Flughafen..</p><p>Der Grund hierfür sind behördliche Maßnahmen.</p>",
+      "durationBegin": "28.12.2026",
+      "durationEnd": "28.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/5fd099dd-0dd5-4d89-a84e-7ce9f0c4d2fd",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-28/0284c28d-0add-4b7b-a99d-eda36e348a3cst%25C3%25B6rungskarte_20261228-193127.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-28/0284c28d-0add-4b7b-a99d-eda36e348a3cst%25C3%25B6rungskarte_20261228-193127.png",
+          "info": "",
+          "alt": "Störungskarte 28.12.2026 19:31:27",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-28/f48b2f23-45d4-46e3-a214-25386eeeeb2bst%25C3%25B6rungskarte_20261228-193409.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-28/f48b2f23-45d4-46e3-a214-25386eeeeb2bst%25C3%25B6rungskarte_20261228-193409.png",
+          "info": "",
+          "alt": "Störungskarte 28.12.2026 19:34:09",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-28/956de0d3-2e90-4551-b59e-e2dead6a1b2cst%25C3%25B6rungskarte_20261228-193507.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-28/956de0d3-2e90-4551-b59e-e2dead6a1b2cst%25C3%25B6rungskarte_20261228-193507.png",
+          "info": "",
+          "alt": "Störungskarte 28.12.2026 19:35:07",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-28/7a5dded8-2b26-45e0-ad6c-519a6c5906d6st%25C3%25B6rungskarte_20261228-193316.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-28/7a5dded8-2b26-45e0-ad6c-519a6c5906d6st%25C3%25B6rungskarte_20261228-193316.png",
+          "info": "",
+          "alt": "Störungskarte 28.12.2026 19:33:16",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "28.12.2026 19:49",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/77de61f2-7cef-4f3c-85f8-39304fb87987",
+      "magnoliaPath": "/aktuell/bayern/no_service_police_activity0"
+    },
+    {
       "id": "084a2e30-3ebb-4856-966d-42e9e5857993",
       "disruptionId": "323e6393-7889-462e-ba62-9abf88840c00",
       "author": "DEUTSCHE_BAHN",
@@ -2213,6 +2093,43 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/55fef4b0-b3b7-4052-8c68-98d12670e6a3",
       "magnoliaPath": "/aktuell/fernverkehr-ag/massive_impairment_technical_problem_railway_section13"
+    },
+    {
+      "id": "3b2a37c4-e511-49ed-b3c4-b25db67f67bd",
+      "disruptionId": "4114aa9b-5575-4b7e-91d5-a03e14d193cc",
+      "author": "S_BAHN_HH",
+      "cause": {
+        "category": "police_activity",
+        "label": "Feuerwehreinsatz auf der Strecke"
+      },
+      "headline": "Derzeit Verspätungen und Ausfälle auf der S1, S2, S3 und S5.",
+      "summary": "Auf der S1, S2, S3 und S5  kommt es derzeit zu Verspätungen und Ausfällen. Grund: Feuerwehreinsatz.\n",
+      "text": "<p>//weitere_Informationen_für_website</p>",
+      "durationBegin": "28.12.2026",
+      "durationEnd": "28.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/4114aa9b-5575-4b7e-91d5-a03e14d193cc",
+      "images": [],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "HH"
+      ],
+      "lines": [
+        {
+          "name": "RE/RB",
+          "filterName": "",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "28.12.2026 18:26",
+      "expand": true,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/3b2a37c4-e511-49ed-b3c4-b25db67f67bd",
+      "magnoliaPath": "/aktuell/nord/impairment_police_activity1"
     },
     {
       "id": "9aaddec4-29bc-47c3-aeb8-646630cf036f",
@@ -2584,85 +2501,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/edfc7706-dace-4d32-90be-097f687506e5",
       "magnoliaPath": "/aktuell/bayern/impairment_construction6"
-    },
-    {
-      "id": "f2cba7e2-6340-4acf-93ff-55baf2e0888a",
-      "disruptionId": "bdd331cc-2916-4695-9af8-c61a7b360efa",
-      "author": "DEUTSCHE_BAHN",
-      "cause": {
-        "category": "other_cause",
-        "label": "Kurzfristige Erkrankung von Personal"
-      },
-      "headline": "Baustelle",
-      "summary": "Aufgrund eines hohen Krankenstandes kommt zu Fahrtausfällen",
-      "text": "<p>Die Linien MEX12/18 von Stuttgart Hbf bis Tübingen Hbf ist beeinträchtigt </p>",
-      "durationBegin": "28.12.2026",
-      "durationEnd": "28.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/bdd331cc-2916-4695-9af8-c61a7b360efa",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://www.arverio-bw.de/",
-          "label": "Arverio-BadenWürttemberg",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "LONG_DISTANCE"
-      ],
-      "states": [
-        "BW"
-      ],
-      "lines": [
-        {
-          "name": "ICE/IC",
-          "filterName": "",
-          "property": "LONG_DISTANCE"
-        }
-      ],
-      "lastModified": "28.12.2026 04:05",
-      "expand": true,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/f2cba7e2-6340-4acf-93ff-55baf2e0888a",
-      "magnoliaPath": "/aktuell/reduced_service_other_cause0"
-    },
-    {
-      "id": "b975cd29-d265-4d5d-8c17-171db96f36ee",
-      "disruptionId": "eeb3acd9-7edc-4833-babb-91f217cbc818",
-      "author": "DEUTSCHE_BAHN",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an einem Signal"
-      },
-      "headline": "//Reparaturen an einem Signal",
-      "summary": "//Zusammenfassung",
-      "text": "//Langtext",
-      "durationBegin": "20.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/eeb3acd9-7edc-4833-babb-91f217cbc818",
-      "images": [],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "BW"
-      ],
-      "lines": [
-        {
-          "name": "SBB S62",
-          "filterName": "SBB S62",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "20.12.2026 11:25",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/b975cd29-d265-4d5d-8c17-171db96f36ee",
-      "magnoliaPath": "/aktuell/reduced_service_technical_problem_railway_section"
     },
     {
       "id": "fe69f5a9-be9d-4182-9c5d-141235a0d1b4",
@@ -3221,15 +3059,15 @@
         "label": "Reparatur an der Strecke"
       },
       "headline": "Königsbrück ⇄ Dresden-Klotzsche - Ersatzverkehr",
-      "summary": "Der Streckenabschnitt von Königsbrück bis Dresden-Klotzsche ist im Moment beeinträchtigt. Über die Dauer der Beeinträchtigung liegen uns leider noch keine Informationen vor. Der Grund ist eine Streckensperrung.",
-      "text": "<p>🚉 <strong>Linie: </strong></p><ul><li>RB33 Dresden-Neustadt – Königsbrück</li></ul><p>ℹ️ <strong>Grund:</strong> Der Grund ist eine Streckensperrung.</p><p>❌&nbsp;<strong>Einschränkungen:</strong> In der Folge kommt es jetzt zu Verspätungen und Teilausfällen.</p><p>↪️&nbsp;<strong>Alternative:</strong> Ein Ersatzverkehr mit Bus ist zwischen Königsbrück und Dresden-Klotzsche eingerichtet. Bitte prüfen Sie Ihre Reiseverbindung kurz vor der Abfahrt des Zuges.</p><p>✅ Bitte informieren Sie sich vor Reiseantritt über Ihre Verbindung auf www.bahn.de oder in der App DB Navigator.</p>",
+      "summary": "Der Streckenabschnitt von Königsbrück bis Dresden-Klotzsche ist im Moment gesperrt. Dauer der Sperrung bis vsl. 05.01.2027. Der Grund ist eine Reparatur an der Strecke.",
+      "text": "<p>🚉 <strong>Linie: </strong></p><ul><li>RB33 Dresden-Neustadt – Königsbrück</li></ul><p>ℹ️ <strong>Grund:</strong> Der Grund ist eine Reparatur an der Strecke.</p><p>❌&nbsp;<strong>Einschränkungen:</strong> In der Folge kommt es jetzt zu Verspätungen und Teilausfällen.</p><p>↪️&nbsp;<strong>Alternative:</strong> Ein Ersatzverkehr mit Bus ist zwischen Königsbrück und Dresden-Klotzsche eingerichtet. Bitte prüfen Sie Ihre Reiseverbindung kurz vor der Abfahrt des Zuges.</p><p>✅ Bitte informieren Sie sich vor Reiseantritt über Ihre Verbindung auf www.bahn.de oder in der App DB Navigator.</p>",
       "durationBegin": "27.12.2026",
-      "durationEnd": "29.12.2026",
+      "durationEnd": "05.01.2027",
       "mapHref": "https://karte.bahn.de/detail/360d044d-4197-4827-a7a5-987a7d4bdbab",
       "images": [
         {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2026-12-28/b265a569-a954-4a3f-a884-1aabf05c4a0fst%25C3%25B6rungskarte_20261228-042719.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2026-12-28/b265a569-a954-4a3f-a884-1aabf05c4a0fst%25C3%25B6rungskarte_20261228-042719.png",
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2026-12-28/7bb00578-b36e-47ba-b2c1-44872456f7bfst%25C3%25B6rungskarte_20261228-042719.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2026-12-28/7bb00578-b36e-47ba-b2c1-44872456f7bfst%25C3%25B6rungskarte_20261228-042719.png",
           "info": "",
           "alt": "Störungskarte 28.12.2026 04:27:19",
           "openInNewTab": true
@@ -3250,10 +3088,9 @@
           "property": "REGIONAL"
         }
       ],
-      "lastModified": "28.12.2026 07:20",
+      "lastModified": "28.12.2026 11:38",
       "expand": false,
       "topDisruption": false,
-      "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/80c5d9a8-7f83-492a-b228-bda3e3315583",
       "magnoliaPath": "/aktuell/suedost/additional_service_technical_problem_railway_section0"
     },
@@ -3633,60 +3470,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/a484319e-cc1b-4667-96e3-d4d556d64ad2",
       "magnoliaPath": "/aktuell/suedost/additional_service_technical_problem_railway_section"
-    },
-    {
-      "id": "d4b7557c-e079-4291-b392-69f987b04de2",
-      "disruptionId": "10a8be3b-40b7-44c1-8963-b43bdba09488",
-      "author": "S_BAHN_HH",
-      "cause": {
-        "category": "technical_problem_other",
-        "label": "Technischer Defekt am Bahnhof"
-      },
-      "headline": "Kein barrierefreier Zugang zur S-Bahn in Barmbek ",
-      "summary": "An der Station Barmbek ist der Aufzug zur S-Bahn außer Betrieb. Bitte nutzen Sie als Alternative die U-Bahnlinie U3 ab Hauptbahnhof oder Landungsbrücken. ",
-      "text": "<p>Für mobilitätseingeschränkte Fahrgäste empfehlen wir folgende Alternative:</p><p></p><p>Barrierefreie Umfahrung:</p><p><strong>Nutzung der&nbsp;U-Bahnlinie U3&nbsp;ab&nbsp;Hauptbahnhof, oder Landungsbrücken.</strong></p><p></p><p>Weitere Informationen:&nbsp;www.hvv.de/aufzuege</p>",
-      "durationBegin": "22.12.2026",
-      "durationEnd": "08.01.2027",
-      "mapHref": "https://karte.bahn.de/detail/10a8be3b-40b7-44c1-8963-b43bdba09488",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://www.hvv.de/de/aufzuege",
-          "label": "Aufzugsplan des hvv",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://geofox.hvv.de/web/de/connections?clear=true&language=de",
-          "label": "Barrierefreie Verbindungssuche in der hvv Fahrplanauskunft",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "HH"
-      ],
-      "lines": [
-        {
-          "name": "S 1",
-          "filterName": "S 1 Hamburg",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 5",
-          "filterName": "S 5 Hamburg",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "22.12.2026 11:38",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/d4b7557c-e079-4291-b392-69f987b04de2",
-      "magnoliaPath": "/aktuell/nord/other_effect_technical_problem_other"
     },
     {
       "id": "23f94fa8-39ad-4bb1-8d03-4db1e9d9167a",
