@@ -58,7 +58,7 @@
       },
       "headline": "⚠️ Aktuell sind folgende Aufzüge im Netz der S-Bahn Hamburg außer Betrieb*:\n\nFür die Übersicht bitte die Meldung aufklappen:",
       "summary": "Für die Übersicht bitte die Meldung aufklappen:",
-      "text": "<p>❌ Rothenburgsort =&gt; Voraussichtlich wieder in Betrieb ab: 08.01.2027</p><p></p><p>❌ Stade Aufzug B (Personenunterführung &lt;-&gt; Bahnsteig RE5 Ri. Cuxhaven - Gleis 1) =&gt;  Voraussichtlich wieder in Betrieb ab: 08.01.2027</p><p></p><p>❌ Buxtehude Aufzug A (Personenunterführung &lt;-&gt; Bahnsteig S5, RE5 Ri. Stade/Cuxhaven - Gleis 1) =&gt;  Voraussichtlich wieder in Betrieb ab: 08.01.2027</p><p></p><p>🚧 Reinbek =&gt; Beide Aufzüge werden vollständig erneuert. Wiederinbetriebnahme voraussichtlich Ende Dezember 2026.</p><p></p><p>🚧 Allermöhe =&gt; Aufzug wird vollständig erneuert. Wiederinbetriebnahme voraussichtlich Ende Februar 2027.</p><p></p><p>*In dieser Übersicht sind alle Aufzüge gelistet, welche für einen Zeitraum länger als 48h Stunden gestört sind. Der aktuelle Betriebsstatus aller Aufzüge kann jederzeit im Aufzugsplan des hvv unter hvv.de/aufzuege abgerufen werden.</p><p></p><p>Alternative, stufenfreie Verbindungen finden Sie auch jederzeit in der hvv-Fahrplanauskunft unter hvv.de sowie in der hvv App, Suchoption Rollstuhl / Kinderwagen.</p>",
+      "text": "<p>❌ Rothenburgsort =&gt; Voraussichtlich wieder in Betrieb ab: 08.01.2027</p><p></p><p>❌ Stade Aufzug B (Personenunterführung &lt;-&gt; Bahnsteig RE5 Ri. Cuxhaven - Gleis 1) =&gt; Voraussichtlich wieder in Betrieb ab: 08.01.2027</p><p>❌ Eidelstedt ist der Aufzug defekt</p><p>🚧 Reinbek =&gt; Beide Aufzüge werden vollständig erneuert. Wiederinbetriebnahme voraussichtlich Ende Dezember 2026.</p><p></p><p>🚧 Allermöhe =&gt; Aufzug wird vollständig erneuert. Wiederinbetriebnahme voraussichtlich Ende Februar 2027.</p><p></p><p>*In dieser Übersicht sind alle Aufzüge gelistet, welche für einen Zeitraum länger als 48h Stunden gestört sind. Der aktuelle Betriebsstatus aller Aufzüge kann jederzeit im Aufzugsplan des hvv unter hvv.de/aufzuege abgerufen werden.</p><p></p><p>Alternative, stufenfreie Verbindungen finden Sie auch jederzeit in der hvv-Fahrplanauskunft unter hvv.de sowie in der hvv App, Suchoption Rollstuhl / Kinderwagen.</p>",
       "durationBegin": "28.12.2026",
       "durationEnd": "08.01.2027",
       "mapHref": "https://karte.bahn.de/detail/08c9bfdf-69df-44a5-aed3-2fbf6c298215",
@@ -108,7 +108,7 @@
           "property": "SBAHN"
         }
       ],
-      "lastModified": "28.12.2026 16:13",
+      "lastModified": "29.12.2026 16:46",
       "expand": false,
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/9b6bb99c-2315-431b-9d75-60430c99f268",
@@ -149,6 +149,62 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/ecc51872-80bf-485d-a759-164a6452cc22",
       "magnoliaPath": "/aktuell/nord/modified_service_construction"
+    },
+    {
+      "id": "b2e8c256-69f4-4c0a-832e-e95c3575888b",
+      "disruptionId": "5580ee30-30e8-4ae0-b28c-1bb5aaf71453",
+      "author": "S_BAHN_HH",
+      "cause": {
+        "category": "medical_emergency",
+        "label": "Ärztliche Versorgung eines Fahrgastes"
+      },
+      "headline": "Derzeit Verspätungen auf der S1.",
+      "summary": "Auf der S1  kommt es derzeit zu Verspätungen. Grund: Rettungswageneinsatz.",
+      "text": "<p>Wegen eines vorangegangenen Rettungswageneinsatzes in Bahrenfeld kommt es auf der Linie der S1 zu Verspätungen und Zugausfällen. </p>",
+      "durationBegin": "29.12.2026",
+      "durationEnd": "29.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/5580ee30-30e8-4ae0-b28c-1bb5aaf71453",
+      "images": [],
+      "downloads": [],
+      "links": [
+        {
+          "href": "https://geofox.de/web/de/connections?anyHandicap=5&extraFare=0",
+          "label": "Barrierefreie Verbindungssuche in der Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        },
+        {
+          "href": "https://www.hvv.de/de/fahrplanauskunft-47242",
+          "label": "Verbindungssuche in der Fahrplanauskunft",
+          "info": "",
+          "openInNewTab": true
+        }
+      ],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "HH",
+        "SH"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 3",
+          "filterName": "S 3 Hamburg",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "29.12.2026 17:53",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/b2e8c256-69f4-4c0a-832e-e95c3575888b",
+      "magnoliaPath": "/aktuell/nord/significant_delays_medical_emergency"
     },
     {
       "id": "cd5c823e-5af5-48f3-afb4-74646799c127",
@@ -252,28 +308,20 @@
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
     },
     {
-      "id": "17aa713c-44bc-4c1d-ab10-281f161da087",
-      "disruptionId": "8c39edb5-ed5b-4bba-8fca-2089f71db47c",
+      "id": "d0b730cc-2a7c-4705-b5b8-4ffabcbef0d4",
+      "disruptionId": "d057ee7c-d6a7-4fa0-9fd0-fa216e1e8eb8",
       "author": "S_BAHN_MUC",
       "cause": {
         "category": "technical_problem_railway_section",
-        "label": "Reparatur an einem Signal"
+        "label": "Reparatur an der Strecke"
       },
-      "headline": "S 1 Freising / Flughafen: Reparatur an einem Signal",
-      "summary": "Die S-Bahnen der Linie S 1 können wieder zwischen Freising/Flughafen ↔ Leuchtenbergring fahren, beginnend mit folgenden Zügen:",
-      "text": "<p>S 1 Feldmoching Abfahrt  10:45 Uhr → Flughafen Ankunft 11:10 Uhr / Freising Ankunft 11:08 Uhr</p><p>S 1 Flughafen Abfahrt 11:11 Uhr / Freising Abfahrt 11:14 Uhr → Leuchtenbergring Ankunft 12:06 Uhr</p><p><strong>Der Ersatzverkehr</strong> zwischen Feldmoching ↔ Flughafen, sowie der Ersatzverkehr zwischen Neufahrn ↔ Freising <strong>endet 11:30 Uhr. </strong></p><p>Die Reparatur an einem Signal ist beendet.</p><p></p>",
-      "durationBegin": "28.12.2026",
+      "headline": "S1 Neufahrn ↔ Freising: Reparatur an der Strecke",
+      "summary": "Zwischen Neufahrn und Freising sind keine Zugfahrten möglich.",
+      "text": "<p></p><p>Wir haben für Sie einen Ersatzverkehr mit Großraumtaxis zwischen Neufahrn und Freising eingerichtet. Bitte nutzen Sie nur die Fahrzeuge mit speziell gekennzeichneter \"Ersatzverkehr\" Beschilderung.</p><p>Der Grund hierfür ist eine Reparatur an der Strecke.</p>",
+      "durationBegin": "29.12.2026",
       "durationEnd": "29.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/8c39edb5-ed5b-4bba-8fca-2089f71db47c",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-29/c79d2532-31d5-4b16-89fc-c6fbd41d510ast%25C3%25B6rungskarte_20261229-062030.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-29/c79d2532-31d5-4b16-89fc-c6fbd41d510ast%25C3%25B6rungskarte_20261229-062030.png",
-          "info": "",
-          "alt": "Störungskarte 29.12.2026 06:20:30",
-          "openInNewTab": true
-        }
-      ],
+      "mapHref": "https://karte.bahn.de/detail/d057ee7c-d6a7-4fa0-9fd0-fa216e1e8eb8",
+      "images": [],
       "downloads": [],
       "links": [],
       "properties": [
@@ -289,12 +337,12 @@
           "property": "SBAHN"
         }
       ],
-      "lastModified": "29.12.2026 10:41",
-      "expand": true,
+      "lastModified": "29.12.2026 18:50",
+      "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/17aa713c-44bc-4c1d-ab10-281f161da087",
-      "magnoliaPath": "/aktuell/bayern/impairment_technical_problem_railway_section4"
+      "detailPagePath": "/service/fahrplaene/d0b730cc-2a7c-4705-b5b8-4ffabcbef0d4",
+      "magnoliaPath": "/aktuell/bayern/no_service_technical_problem_railway_section0"
     },
     {
       "id": "10ed407b-e1f7-4728-8c16-d12377a6b006",
@@ -1877,62 +1925,49 @@
       "magnoliaPath": "/aktuell/fernverkehr-ag/massive_impairment_technical_problem_railway_section13"
     },
     {
-      "id": "52a9b1bf-1b55-4d66-bc42-3d19716787f6",
-      "disruptionId": "3ebbcfdf-10b8-4e36-a5c7-aa40e3809a9b",
-      "author": "S_BAHN_HH",
+      "id": "ee429bf4-eb51-455d-a667-6d27c3105021",
+      "disruptionId": "b2a561ff-a3bc-4542-ad26-066a03590faf",
+      "author": "S_BAHN_MUC",
       "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
+        "category": "technical_problem_railway_section",
+        "label": "Reparatur an der Strecke"
       },
-      "headline": "Vom 29.12.2026 10:00 Uhr bis  29.12.2026 11:00 Uhr fährt die S2 im 20 Minuten Takt zwischen Berliner Tor u. Billwerder-Moorfleet.",
-      "summary": "Vom 29.12.2026 10:00 Uhr bis  29.12.2026 11:00 Uhr fährt die S2 im 20 Minuten Takt zwischen Berliner Tor u. Billwerder-Moorfleet. Grund sind kurzfristige Bauarbeiten.\n",
-      "text": "<p></p>",
+      "headline": "S7 Baierbrunn ↔ Ebenhausen-Schäftlarn: Reparatur an der Strecke",
+      "summary": "Zwischen Baierbrunn und Ebenhausen-Schäftlarn kommt es zu geringen Verspätungen.",
+      "text": "<p>Der Grund hierfür ist eine Reparatur an der Strecke.</p>",
       "durationBegin": "29.12.2026",
       "durationEnd": "29.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/3ebbcfdf-10b8-4e36-a5c7-aa40e3809a9b",
+      "mapHref": "https://karte.bahn.de/detail/b2a561ff-a3bc-4542-ad26-066a03590faf",
       "images": [
         {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_hamburg/2026-12-29/4c6636bd-1286-4be9-8c71-417b2d37584est%25C3%25B6rungskarte_20261228-100853.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_hamburg/2026-12-29/4c6636bd-1286-4be9-8c71-417b2d37584est%25C3%25B6rungskarte_20261228-100853.png",
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-29/115e2a13-c83b-440c-a8e3-d0dabdedf4ccst%25C3%25B6rungskarte_20261229-170503.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-29/115e2a13-c83b-440c-a8e3-d0dabdedf4ccst%25C3%25B6rungskarte_20261229-170503.png",
           "info": "",
-          "alt": "Störungskarte 28.12.2026 10:08:53",
+          "alt": "Störungskarte 29.12.2026 17:05:03",
           "openInNewTab": true
         }
       ],
       "downloads": [],
-      "links": [
-        {
-          "href": "https://geofox.de/web/de/connections?anyHandicap=5&extraFare=0",
-          "label": "Barrierefreie Verbindungssuche in der Fahrplanauskunft",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://www.hvv.de/de/fahrplanauskunft-47242",
-          "label": "Verbindungssuche in der Fahrplanauskunft",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
+      "links": [],
       "properties": [
         "SBAHN"
       ],
       "states": [
-        "HH"
+        "BY"
       ],
       "lines": [
         {
-          "name": "S 2",
-          "filterName": "S 2 Hamburg",
+          "name": "S 7",
+          "filterName": "S 7 München",
           "property": "SBAHN"
         }
       ],
-      "lastModified": "29.12.2026 10:01",
+      "lastModified": "29.12.2026 18:12",
       "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/52a9b1bf-1b55-4d66-bc42-3d19716787f6",
-      "magnoliaPath": "/aktuell/nord/impairment_construction0"
+      "detailPagePath": "/service/fahrplaene/ee429bf4-eb51-455d-a667-6d27c3105021",
+      "magnoliaPath": "/aktuell/bayern/impairment_technical_problem_railway_section5"
     },
     {
       "id": "6f85abd2-a93a-4cef-83ed-c0ae0a3229eb",
@@ -2899,15 +2934,15 @@
         "label": "Reparatur an der Strecke"
       },
       "headline": "Königsbrück ⇄ Dresden-Klotzsche - Ersatzverkehr",
-      "summary": "Der Streckenabschnitt von Königsbrück bis Dresden-Klotzsche ist im Moment gesperrt. Dauer der Sperrung bis vsl. 05.01.2027. Der Grund ist eine Reparatur an der Strecke.",
+      "summary": "Der Streckenabschnitt von Königsbrück bis Dresden-Klotzsche ist im Moment gesperrt. Dauer der Sperrung bis 29.12.2026, ganztägig. Der Grund ist eine Reparatur an der Strecke.",
       "text": "<p>🚉 <strong>Linie: </strong></p><ul><li>RB33 Dresden-Neustadt – Königsbrück</li></ul><p>ℹ️ <strong>Grund:</strong> Der Grund ist eine Reparatur an der Strecke.</p><p>❌&nbsp;<strong>Einschränkungen:</strong> In der Folge kommt es jetzt zu Verspätungen und Teilausfällen.</p><p>↪️&nbsp;<strong>Alternative:</strong> Ein Ersatzverkehr mit Bus ist zwischen Königsbrück und Dresden-Klotzsche eingerichtet. Bitte prüfen Sie Ihre Reiseverbindung kurz vor der Abfahrt des Zuges.</p><p>✅ Bitte informieren Sie sich vor Reiseantritt über Ihre Verbindung auf www.bahn.de oder in der App DB Navigator.</p>",
       "durationBegin": "27.12.2026",
-      "durationEnd": "05.01.2027",
+      "durationEnd": "29.12.2026",
       "mapHref": "https://karte.bahn.de/detail/360d044d-4197-4827-a7a5-987a7d4bdbab",
       "images": [
         {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2026-12-28/7bb00578-b36e-47ba-b2c1-44872456f7bfst%25C3%25B6rungskarte_20261228-042719.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2026-12-28/7bb00578-b36e-47ba-b2c1-44872456f7bfst%25C3%25B6rungskarte_20261228-042719.png",
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2026-12-29/4ff8171b-9b18-4250-8647-04f81c9f8313st%25C3%25B6rungskarte_20261228-042719.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2026-12-29/4ff8171b-9b18-4250-8647-04f81c9f8313st%25C3%25B6rungskarte_20261228-042719.png",
           "info": "",
           "alt": "Störungskarte 28.12.2026 04:27:19",
           "openInNewTab": true
@@ -2928,9 +2963,10 @@
           "property": "REGIONAL"
         }
       ],
-      "lastModified": "28.12.2026 11:38",
+      "lastModified": "29.12.2026 13:21",
       "expand": false,
       "topDisruption": false,
+      "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/80c5d9a8-7f83-492a-b228-bda3e3315583",
       "magnoliaPath": "/aktuell/suedost/additional_service_technical_problem_railway_section0"
     },
