@@ -49,6 +49,60 @@
       "magnoliaPath": "/aktuell/fernverkehr-ag/impairment_technical_problem_railway_section27"
     },
     {
+      "id": "529ce7d5-66a7-4bb1-be68-a317e5af78f0",
+      "disruptionId": "5b9faae7-8673-4e18-b7c3-36e5885cbe8b",
+      "author": "S_BAHN_HH",
+      "cause": {
+        "category": "police_activity",
+        "label": "Polizeieinsatz"
+      },
+      "headline": "Derzeit Verspätungen und Ausfälle auf der S1, S2, S3 und S5.",
+      "summary": "Auf der S1, S2, S3 und S5  kommt es derzeit zu Verspätungen und Ausfällen. Grund ist ein Vorangegangener Polizeieinsatz\n",
+      "text": "<p>Grund ist ein Vorangegangener Polizeieinsatz</p>",
+      "durationBegin": "30.12.2026",
+      "durationEnd": "31.12.2026",
+      "mapHref": "https://karte.bahn.de/detail/5b9faae7-8673-4e18-b7c3-36e5885cbe8b",
+      "images": [],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "HH",
+        "SH",
+        "NI"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 2",
+          "filterName": "S 2 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 3",
+          "filterName": "S 3 Hamburg",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 5",
+          "filterName": "S 5 Hamburg",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "30.12.2026 19:08",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/529ce7d5-66a7-4bb1-be68-a317e5af78f0",
+      "magnoliaPath": "/aktuell/nord/significant_delays_police_activity0"
+    },
+    {
       "id": "9b6bb99c-2315-431b-9d75-60430c99f268",
       "disruptionId": "08c9bfdf-69df-44a5-aed3-2fbf6c298215",
       "author": "S_BAHN_HH",
@@ -58,7 +112,7 @@
       },
       "headline": "⚠️ Aktuell sind folgende Aufzüge im Netz der S-Bahn Hamburg außer Betrieb*:\n\nFür die Übersicht bitte die Meldung aufklappen:",
       "summary": "Für die Übersicht bitte die Meldung aufklappen:",
-      "text": "<p>❌ Rothenburgsort =&gt; Voraussichtlich wieder in Betrieb ab: 08.01.2027</p><p></p><p>❌ Stade Aufzug B (Personenunterführung &lt;-&gt; Bahnsteig RE5 Ri. Cuxhaven - Gleis 1) =&gt; Voraussichtlich wieder in Betrieb ab: 08.01.2027</p><p>❌ Eidelstedt ist der Aufzug defekt</p><p>🚧 Reinbek =&gt; Beide Aufzüge werden vollständig erneuert. Wiederinbetriebnahme voraussichtlich Ende Dezember 2026.</p><p></p><p>🚧 Allermöhe =&gt; Aufzug wird vollständig erneuert. Wiederinbetriebnahme voraussichtlich Ende Februar 2027.</p><p></p><p>*In dieser Übersicht sind alle Aufzüge gelistet, welche für einen Zeitraum länger als 48h Stunden gestört sind. Der aktuelle Betriebsstatus aller Aufzüge kann jederzeit im Aufzugsplan des hvv unter hvv.de/aufzuege abgerufen werden.</p><p></p><p>Alternative, stufenfreie Verbindungen finden Sie auch jederzeit in der hvv-Fahrplanauskunft unter hvv.de sowie in der hvv App, Suchoption Rollstuhl / Kinderwagen.</p>",
+      "text": "<p>❌ Rothenburgsort =&gt; Voraussichtlich wieder in Betrieb ab: 08.01.2027</p><p></p><p>❌ Stade Aufzug B (Personenunterführung &lt;-&gt; Bahnsteig RE5 Ri. Cuxhaven - Gleis 1) =&gt; Voraussichtlich wieder in Betrieb ab: 08.01.2027</p><p></p><p>🚧 Allermöhe =&gt; Aufzug wird vollständig erneuert. Wiederinbetriebnahme voraussichtlich Ende Februar 2027.</p><p></p><p>*In dieser Übersicht sind alle Aufzüge gelistet, welche für einen Zeitraum länger als 48h Stunden gestört sind. Der aktuelle Betriebsstatus aller Aufzüge kann jederzeit im Aufzugsplan des hvv unter hvv.de/aufzuege abgerufen werden.</p><p></p><p>Alternative, stufenfreie Verbindungen finden Sie auch jederzeit in der hvv-Fahrplanauskunft unter hvv.de sowie in der hvv App, Suchoption Rollstuhl / Kinderwagen.</p>",
       "durationBegin": "28.12.2026",
       "durationEnd": "08.01.2027",
       "mapHref": "https://karte.bahn.de/detail/08c9bfdf-69df-44a5-aed3-2fbf6c298215",
@@ -108,169 +162,57 @@
           "property": "SBAHN"
         }
       ],
-      "lastModified": "29.12.2026 16:46",
+      "lastModified": "30.12.2026 14:39",
       "expand": false,
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/9b6bb99c-2315-431b-9d75-60430c99f268",
       "magnoliaPath": "/aktuell/nord/other_effect_technical_problem_other1"
     },
     {
-      "id": "7f1d8af4-1ae6-447d-b1bd-b54b8183294f",
-      "disruptionId": "bde7fc69-4830-4244-b7a7-beb1017b8be1",
-      "author": "REGIO_NORD",
-      "cause": {
-        "category": "medical_emergency",
-        "label": "Notarzteinsatz auf der Strecke"
-      },
-      "headline": "Notarzteinsatz auf der Strecke zwischen Bohmte und Osnabrück Hbf beendet",
-      "summary": "Der Notarzteinsatz auf der Strecke zwischen Bohmte und Osnabrück Hbf ist beendet. In Folge sind Verspätungen und (Teil-)Ausfälle möglich. Prüfen Sie bitte rechtzeitig vor Fahrtantritt Ihre Reiseverbindung.",
-      "text": "<p>Der von der Firma DB Regio eingerichtete Ersatzverkehr mit Bussen im Pendel zwischen Bohmte und Osnabrück Hbf wird sukzessive eingestellt.</p><p>Informationen zu der örtlichen Lage der jeweiligen Ersatzhaltestellen finden Sie unter bahnhof.de.&nbsp;</p><p>Bitte informieren Sie sich weiterhin unmittelbar vor Reiseantritt über Ihre Reiseverbindung in der Reiseauskunft unter bahn.de, in der App DB Navigator oder beim regionalen Kundendialog unter 0511 45901645.&nbsp;</p><p>Bei Verspätungen und Zugausfällen informieren Sie sich bitte über Ihre gesetzlichen Ansprüche auf bahn.de/fahrgastrechte.&nbsp;</p><p>Bei entstehenden Reisezeitverlängerungen bedanken wir uns für Ihre Geduld.&nbsp;</p>",
-      "durationBegin": "30.12.2026",
-      "durationEnd": "30.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/bde7fc69-4830-4244-b7a7-beb1017b8be1",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-30/60d07038-fad5-4a40-919e-53b8bfe66ce7st%25C3%25B6rungskarte_20261230-085003.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-30/60d07038-fad5-4a40-919e-53b8bfe66ce7st%25C3%25B6rungskarte_20261230-085003.png",
-          "info": "",
-          "alt": "Störungskarte 30.12.2026 08:50:03",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://regional.bahn.de/regionen/niedersachsen-bremen/services/ran_kontakt",
-          "label": "Regionaler Kundendialog Niedersachsen und Bremen ",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://www.bahn.de/service/mobile/db-navigator",
-          "label": "App DB Navigator ",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://www.bahn.de/service/informationen-buchung/fahrgastrechte",
-          "label": "bahn.de/fahrgastrechte ",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://www.bahn.de/",
-          "label": "bahn.de",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://db.info/",
-          "label": "Lageplan des Ersatzverkehrs ",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "HB",
-        "NI"
-      ],
-      "lines": [
-        {
-          "name": "Bus RE9",
-          "filterName": "Bus RE9",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 9",
-          "filterName": "RE 9",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "30.12.2026 12:10",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/7f1d8af4-1ae6-447d-b1bd-b54b8183294f",
-      "magnoliaPath": "/aktuell/nord/impairment_medical_emergency1"
-    },
-    {
-      "id": "f05934c5-adf9-4526-80b7-75f71dafbe22",
-      "disruptionId": "4562c9ca-5305-45f5-9e1b-744a422f0236",
-      "author": "REGIO_NORD",
+      "id": "3251b6e8-b586-4e1c-bbeb-142961f6d14d",
+      "disruptionId": "0f012313-cd7e-4edc-80ee-c819acf29d32",
+      "author": "REGIO_SUEDOST",
       "cause": {
         "category": "technical_problem_railway_section",
-        "label": "Technischer Defekt an einem Bahnübergang"
+        "label": "Reparatur an der Oberleitung"
       },
-      "headline": "Technischer Defekt an einem Bahnübergang zwischen Elmshorn und Hamburg Hbf",
-      "summary": "Aufgrund eines technischen Defekts an einem Bahnübergang zwischen Elmshorn und Hamburg Hbf kommt es zu Verspätungen und (Teil-)Ausfällen. Bitte prüfen Sie rechtzeitig vor Fahrtantritt Ihre Reiseverbindung.",
-      "text": "<p>Die Züge von/nach Kiel Hbf/Flensburg beginnen/enden in Hamburg-Altona. Nutzen Sie bitte von/nach Hamburg Hbf die Züge der S-Bahn.</p><p>Bitte informieren Sie sich weiterhin unmittelbar vor Reiseantritt über Ihre Reiseverbindung in der Reiseauskunft unter bahn.de, in der App DB Navigator oder beim regionalen Kundendialog unter 0431 53440500. &nbsp;</p><p>Bei Verspätungen und Zugausfällen informieren Sie sich bitte über Ihre gesetzlichen Ansprüche auf bahn.de/fahrgastrechte. &nbsp;</p><p>Bei entstehenden Reisezeitverlängerungen bedanken wir uns für Ihre Geduld. &nbsp;</p><p></p>",
+      "headline": "Klostermansfeld ⇄ Sangerhausen - Fahrtausfälle",
+      "summary": "Der Streckenabschnitt von Klostermansfeld bis Sangerhausen ist im Moment gesperrt. Über die Dauer der Sperrung liegen uns leider noch keine Informationen vor. Der Grund ist eine Reparatur an der Oberleitung.",
+      "text": "<p>🚉 <strong>Linie: </strong></p><ul><li>RE10 Magdeburg - Erfurt</li></ul><p>ℹ️ <strong>Grund:</strong> Der Grund ist eine Reparatur an der Oberleitung.</p><p>❌&nbsp;<strong>Einschränkungen:</strong> Die Züge fallen zwischen Klostermansfeld und Sangerhausen aus.</p><p>↪️&nbsp;<strong>Alternative:</strong> Ein Ersatzverkehr mit Bus ist eingerichtet. Dieser verkehr im Pendel zwischen Klostermansfeld und Sangerhausen.Start Klostermansfeld um 17:33 Uhr.</p><p>✅ Bitte informieren Sie sich vor Reiseantritt über Ihre Verbindung auf www.bahn.de oder in der App DB Navigator.</p>",
       "durationBegin": "30.12.2026",
       "durationEnd": "30.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/4562c9ca-5305-45f5-9e1b-744a422f0236",
+      "mapHref": "https://karte.bahn.de/detail/0f012313-cd7e-4edc-80ee-c819acf29d32",
       "images": [
         {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-30/b4376046-b0db-4902-9c84-793af3d42152st%25C3%25B6rungskarte_20261230-111023.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_nord/2026-12-30/b4376046-b0db-4902-9c84-793af3d42152st%25C3%25B6rungskarte_20261230-111023.png",
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2026-12-30/2e47f8c1-813d-4f9e-90a5-420f92f113b4st%25C3%25B6rungskarte_20261230-174254.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2026-12-30/2e47f8c1-813d-4f9e-90a5-420f92f113b4st%25C3%25B6rungskarte_20261230-174254.png",
           "info": "",
-          "alt": "Störungskarte 30.12.2026 11:10:23",
+          "alt": "Störungskarte 30.12.2026 17:42:54",
           "openInNewTab": true
         }
       ],
       "downloads": [],
-      "links": [
-        {
-          "href": "https://www.bahn.de/service/informationen-buchung/fahrgastrechte",
-          "label": "bahn.de/fahrgastrechte ",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://regional.bahn.de/regionen/schleswig-holstein/services/kontakt",
-          "label": "Regionaler Kundendialog Schleswig-Holstein  ",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://www.bahn.de/service/mobile/db-navigator",
-          "label": "App DB Navigator ",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://www.bahn.de/",
-          "label": "bahn.de",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
+      "links": [],
       "properties": [
         "REGIONAL"
       ],
       "states": [
-        "HH",
-        "SH"
+        "ST",
+        "TH"
       ],
       "lines": [
         {
-          "name": "RE 7",
-          "filterName": "RE 7",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 70",
-          "filterName": "RE 70",
+          "name": "RE 10",
+          "filterName": "RE 10",
           "property": "REGIONAL"
         }
       ],
-      "lastModified": "30.12.2026 11:11",
+      "lastModified": "30.12.2026 17:44",
       "expand": false,
       "topDisruption": false,
       "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/f05934c5-adf9-4526-80b7-75f71dafbe22",
-      "magnoliaPath": "/aktuell/nord/impairment_technical_problem_railway_section"
+      "detailPagePath": "/service/fahrplaene/3251b6e8-b586-4e1c-bbeb-142961f6d14d",
+      "magnoliaPath": "/aktuell/suedost/reduced_service_technical_problem_railway_section"
     },
     {
       "id": "ecc51872-80bf-485d-a759-164a6452cc22",
@@ -408,130 +350,6 @@
       "detailPageRel": "nofollow",
       "detailPagePath": "/service/fahrplaene/29be079d-dfea-41ee-aa33-c2b1ddcc0220",
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
-    },
-    {
-      "id": "111b347f-9191-4d59-aaa9-f883c50d1e4c",
-      "disruptionId": "d9eb8d1e-12a6-4da9-9531-3356c65202db",
-      "author": "S_BAHN_HH",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an der Strecke"
-      },
-      "headline": "Derzeit keine S1 zw. Wandsbeker Chaussee u. Barmbek",
-      "summary": "Derzeit fährt keine S1 zwischen Wandsbeker Chaussee und Barmbek. Grund: Technische Störung an der Strecke. Nutzen Sie alternativ die U1, U3 oder den eingerichteten Ersatzverkehr mit Bussen. ",
-      "text": "<p>Alternative FahrtmöglichkeitenAb Wandsbeker Chaussee U1 Richtung Ohlstedt / Großhansdorf bis Wandsbek Markt- Buslinie 23 (Richtung Sengelmannstraße) im Abfahrtsbereich B oder Buslinie 31 (Richtung Barmbek) im Abfahrtsbereich G bis Barmbek. Dort besteht Anschluss an die S-Bahn Richtung Airport. Ab BarmbekBuslinie 23 (Richtung Billstedt) oder Buslinie 31 (Richtung Billstedt) im Abfahrtsbereich C bis Wandsbek Markt. Dann mit der U1 Richtung Norderstedt Mitte, bis Wandsbeker Chaussee. Dort besteht Anschluss an die S-Bahn Richtung Blankenese / Wedel. Fahrgäste zum Airport: Nutzen bitte ab Hauptbahnhof oder Jungfernstieg die Linie U1 Richtung Norderstedt Mitte bis Ohlsdorf. In Ohlsdorf kann in die S-Bahn Richtung Airport umgestiegen werden. </p>",
-      "durationBegin": "30.12.2026",
-      "durationEnd": "30.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/d9eb8d1e-12a6-4da9-9531-3356c65202db",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_hamburg/2026-12-30/e61e3cf8-bb6e-4b3b-aae1-afb599b23927st%25C3%25B6rungskarte_20261230-110854.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_hamburg/2026-12-30/e61e3cf8-bb6e-4b3b-aae1-afb599b23927st%25C3%25B6rungskarte_20261230-110854.png",
-          "info": "",
-          "alt": "Störungskarte 30.12.2026 11:08:54",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_hamburg/2026-12-30/201a71c7-c294-4ddf-96a1-5be07880d3d5st%25C3%25B6rungskarte_20261230-120407.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_hamburg/2026-12-30/201a71c7-c294-4ddf-96a1-5be07880d3d5st%25C3%25B6rungskarte_20261230-120407.png",
-          "info": "",
-          "alt": "Störungskarte 30.12.2026 12:04:07",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_hamburg/2026-12-30/ef5513bb-4587-4460-9344-9776e19aadfdst%25C3%25B6rungskarte_20261230-120643.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_hamburg/2026-12-30/ef5513bb-4587-4460-9344-9776e19aadfdst%25C3%25B6rungskarte_20261230-120643.png",
-          "info": "",
-          "alt": "Störungskarte 30.12.2026 12:06:43",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_hamburg/2026-12-30/ad3a8f6f-b6b3-4ed8-aed1-641f18a2e2c0st%25C3%25B6rungskarte_20261230-120431.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_hamburg/2026-12-30/ad3a8f6f-b6b3-4ed8-aed1-641f18a2e2c0st%25C3%25B6rungskarte_20261230-120431.png",
-          "info": "",
-          "alt": "Störungskarte 30.12.2026 12:04:31",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://www.hvv.de/de/fahrplanauskunft-47242",
-          "label": "Verbindungssuche in der Fahrplanauskunft",
-          "info": "",
-          "openInNewTab": true
-        },
-        {
-          "href": "https://geofox.de/web/de/connections?anyHandicap=5&extraFare=0",
-          "label": "Barrierefreie Verbindungssuche in der Fahrplanauskunft",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "HH"
-      ],
-      "lines": [
-        {
-          "name": "S 1",
-          "filterName": "S 1 Hamburg",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "30.12.2026 12:15",
-      "expand": true,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/111b347f-9191-4d59-aaa9-f883c50d1e4c",
-      "magnoliaPath": "/aktuell/nord/no_service_technical_problem_railway_section"
-    },
-    {
-      "id": "8d957f0a-84b3-433e-a385-54069b309edf",
-      "disruptionId": "4b90005a-ca7d-4a76-bf2e-8a8377b8165e",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "technical_problem_railway_section",
-        "label": "Reparatur an einem Signal"
-      },
-      "headline": "S 1 Feldmoching ↔ Freising/Flughafen: Reparatur an einem Signal",
-      "summary": "Die S-Bahnen der Linie S 1 verkehren bis auf Weiteres nur zwischen Leuchtenbergring und Feldmoching.",
-      "text": "<p>Wir haben für Sie einen <strong>Ersatzverkehr </strong>zwischen <strong>Feldmoching und Flughafen</strong> mit Bus und Taxis <strong>eingerichtet</strong>.</p><p>Zudem besteht ein <strong>Ersatzverkehr </strong>zwischen <strong>Neufahrn und Freising</strong>. Hier ist ein Umstieg in Neufahrn erforderlich.</p><p>Nutzen Sie hierfür bitte nur die Fahrzeuge mit der speziell gekennzeichneten EV Beschilderung.</p><p><strong>Fahrgäste von und zum Flughafen nutzen bitte alternativ die S8.</strong></p><p>Der Grund hierfür ist eine Reparatur an einem Signal.</p>",
-      "durationBegin": "30.12.2026",
-      "durationEnd": "30.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/4b90005a-ca7d-4a76-bf2e-8a8377b8165e",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-30/f8641d95-4056-4f44-9834-1fb8533565c4st%25C3%25B6rungskarte_20261230-080432.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-30/f8641d95-4056-4f44-9834-1fb8533565c4st%25C3%25B6rungskarte_20261230-080432.png",
-          "info": "",
-          "alt": "Störungskarte 30.12.2026 08:04:32",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "S 1",
-          "filterName": "S 1 München",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "30.12.2026 11:38",
-      "expand": true,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/8d957f0a-84b3-433e-a385-54069b309edf",
-      "magnoliaPath": "/aktuell/bayern/significant_delays_technical_problem_railway_section1"
     },
     {
       "id": "10ed407b-e1f7-4728-8c16-d12377a6b006",
@@ -3408,6 +3226,83 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/a484319e-cc1b-4667-96e3-d4d556d64ad2",
       "magnoliaPath": "/aktuell/suedost/additional_service_technical_problem_railway_section"
+    },
+    {
+      "id": "14b35fce-647e-4a62-aa5d-1508f50f932d",
+      "disruptionId": "f8f9c17d-5f24-49da-87d5-c46c4f5788e3",
+      "author": "DEUTSCHE_BAHN",
+      "cause": {
+        "category": "weather_storm",
+        "label": "Unwetter"
+      },
+      "headline": "Unwetter Südwesten",
+      "summary": "Unwetter Südwesten",
+      "text": "<p>Aufgrund eines Unwetters  kann es derzeit leider zu Verspätungen kommen.</p><p>Bitte prüfen Sie Ihre Reiseverbindung kurz vor der Abfahrt des Zuges.</p>",
+      "durationBegin": "31.12.2026",
+      "durationEnd": "01.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/f8f9c17d-5f24-49da-87d5-c46c4f5788e3",
+      "images": [],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "REGIONAL"
+      ],
+      "states": [
+        "BW"
+      ],
+      "lines": [
+        {
+          "name": "SWE RB42",
+          "filterName": "SWE RB42",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "SWE RB42a",
+          "filterName": "SWE RB42a",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "SWE RB43",
+          "filterName": "SWE RB43",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "SWE RB66",
+          "filterName": "SWE RB66",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "SWE RB68",
+          "filterName": "SWE RB68",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "SWE RB68a",
+          "filterName": "SWE RB68a",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "SWE RE42",
+          "filterName": "SWE RE42",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "SWE RS5",
+          "filterName": "SWE RS5",
+          "property": "REGIONAL"
+        },
+        {
+          "name": "SWE RS51",
+          "filterName": "SWE RS51",
+          "property": "REGIONAL"
+        }
+      ],
+      "lastModified": "30.12.2026 14:21",
+      "expand": false,
+      "topDisruption": false,
+      "detailPageRel": "nofollow",
+      "detailPagePath": "/service/fahrplaene/14b35fce-647e-4a62-aa5d-1508f50f932d",
+      "magnoliaPath": "/aktuell/significant_delays_weather_storm"
     },
     {
       "id": "23f94fa8-39ad-4bb1-8d03-4db1e9d9167a",
