@@ -252,6 +252,80 @@
       "magnoliaPath": "/aktuell/nordost/s-bahn-berlin"
     },
     {
+      "id": "65e474da-a97b-4b8c-9438-152e5a1510c1",
+      "disruptionId": "7fbd12a5-e949-4261-850d-dadd114d19e7",
+      "author": "S_BAHN_MUC",
+      "cause": {
+        "category": "technical_problem_other",
+        "label": "Technischer Defekt am Bahnhof"
+      },
+      "headline": "Aufzugsmeldung: Rosenheimer Platz",
+      "summary": "Der Aufzug am Rosenheimer Platz zwischen Verteilerebene und Bahnsteig ist bis voraussichtlich Ende Februar 2027 außer Betrieb.",
+      "text": "<p><strong>Alternative: </strong></p><ul><li>Fahrgäste, die auf einen stufenfreien Zugang angewiesen sind, werden gebeten, zum Aus- oder Umsteigen den <strong>Ostbahnhof </strong>oder <strong>Isartor </strong>zu nutzen.</li><li>Bei <strong>Unterstützungsbedarf </strong>hilft die <strong>Mobilitätsservice-Zentrale:</strong> 030 65212888.</li></ul>",
+      "durationBegin": "01.01.2027",
+      "durationEnd": "31.01.2027",
+      "mapHref": "https://karte.bahn.de/detail/7fbd12a5-e949-4261-850d-dadd114d19e7",
+      "images": [
+        {
+          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2027-01-01/94a5faf3-a151-45ec-9c04-4c75448b94ffst%25C3%25B6rungskarte_20261214-062547.png",
+          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2027-01-01/94a5faf3-a151-45ec-9c04-4c75448b94ffst%25C3%25B6rungskarte_20261214-062547.png",
+          "info": "",
+          "alt": "Störungskarte 14.12.2026 06:25:47",
+          "openInNewTab": true
+        }
+      ],
+      "downloads": [],
+      "links": [],
+      "properties": [
+        "SBAHN"
+      ],
+      "states": [
+        "BY"
+      ],
+      "lines": [
+        {
+          "name": "S 1",
+          "filterName": "S 1 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 2",
+          "filterName": "S 2 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 3",
+          "filterName": "S 3 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 4",
+          "filterName": "S 4 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 5",
+          "filterName": "S 5 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 6",
+          "filterName": "S 6 München",
+          "property": "SBAHN"
+        },
+        {
+          "name": "S 8",
+          "filterName": "S 8 München",
+          "property": "SBAHN"
+        }
+      ],
+      "lastModified": "01.01.2027 00:01",
+      "expand": false,
+      "topDisruption": false,
+      "detailPagePath": "/service/fahrplaene/65e474da-a97b-4b8c-9438-152e5a1510c1",
+      "magnoliaPath": "/aktuell/bayern/no_service_technical_problem_other"
+    },
+    {
       "id": "2d675c46-fe0d-4c4e-93f5-b2d4ca73f16c",
       "disruptionId": "56ddb76b-76ec-47db-b39f-140908d05ef8",
       "author": "S_BAHN_MUC",
@@ -1772,51 +1846,6 @@
       "magnoliaPath": "/aktuell/bayern/no_service_construction2"
     },
     {
-      "id": "7bba607e-ce88-4f7f-95ac-1ef31f7f6c80",
-      "disruptionId": "a3ffb9ea-8420-486f-8c8b-2110d4030fa4",
-      "author": "S_BAHN_MUC",
-      "cause": {
-        "category": "police_activity",
-        "label": "Feuerwehreinsatz auf der Strecke"
-      },
-      "headline": "S1 Oberschleißheim ↔ Unterschleißheim: Feuerwehreinsatz",
-      "summary": "Zwischen Oberschleißheim und Unterschleißheim kommt es zu Verspätungen von 15 bis zu 20 Minuten und vereinzelt vorzeitigen Zugwenden.",
-      "text": "<p>In diesem Bereich fahren die Züge mit verminderter Geschwindigkeit.</p><p><strong>Alternativ Fahrgäste aus/in Richtung Innenstadt mit Fahrtziel Flughafen nutzen bitte die Linie S8.</strong></p><p>Der Grund hierfür ist ein Feuerwehreinsatz.</p>",
-      "durationBegin": "31.12.2026",
-      "durationEnd": "31.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/a3ffb9ea-8420-486f-8c8b-2110d4030fa4",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/38ff730e-547c-4292-b48f-b9bb87ba6846st%25C3%25B6rungskarte_20261231-201753.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_sbahn_muenchen/2026-12-31/38ff730e-547c-4292-b48f-b9bb87ba6846st%25C3%25B6rungskarte_20261231-201753.png",
-          "info": "",
-          "alt": "Störungskarte 31.12.2026 20:17:53",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "SBAHN"
-      ],
-      "states": [
-        "BY"
-      ],
-      "lines": [
-        {
-          "name": "S 1",
-          "filterName": "S 1 München",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "31.12.2026 21:34",
-      "expand": true,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/7bba607e-ce88-4f7f-95ac-1ef31f7f6c80",
-      "magnoliaPath": "/aktuell/bayern/massive_impairment_police_activity"
-    },
-    {
       "id": "084a2e30-3ebb-4856-966d-42e9e5857993",
       "disruptionId": "323e6393-7889-462e-ba62-9abf88840c00",
       "author": "DEUTSCHE_BAHN",
@@ -3246,51 +3275,6 @@
       "magnoliaPath": "/aktuell/baden-wuerttemberg/modified_service_technical_problem_railway_section"
     },
     {
-      "id": "ad2e75e9-e9ee-4a17-8418-8565cc4c5aa4",
-      "disruptionId": "5b8c8261-8b1a-47ba-8924-48476883b3b8",
-      "author": "REGIO_SUEDOST",
-      "cause": {
-        "category": "other_cause",
-        "label": "Kurzfristige Erkrankung von Personal"
-      },
-      "headline": "Wolfsburg Hbf ⇄ Mieste - Ersatzverkehr",
-      "summary": "Die Linie RB35 zwischen Wolfsburg Hbf und Mieste ist beeinträchtigt. ",
-      "text": "<p>🚉 <strong>Linien:</strong></p><ul><li>RB35 Stendal - Wolfsburg</li></ul><p>ℹ️ <strong>Grund:</strong> Der Grund ist ein kurzfristiger Personalausfall.</p><p>❌&nbsp;<strong>Einschränkungen:</strong> Die Züge der Linie RB 35 fallen zwischen Wolfsburg Hbf und Mieste aus.</p><p>↪️&nbsp;<strong>Alternative:</strong> Ein Ersatzverkehr mit Bus ist eingerichtet. Bitte beachten Sie die abweichenden Fahrpläne des Ersatzverkehrs und rechnen Sie mit längeren Umstiegszeiten.</p><p>✅ Wir empfehlen Ihnen, sich vor Reiseantritt über Ihre Verbindung auf www.bahn.de oder in der App DB Navigator zu informieren.</p>",
-      "durationBegin": "31.12.2026",
-      "durationEnd": "31.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/5b8c8261-8b1a-47ba-8924-48476883b3b8",
-      "images": [
-        {
-          "href": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2026-12-31/c43f6536-7a53-4374-bfd5-ec978ad8fd6fst%25C3%25B6rungskarte_20261231-062813.png",
-          "label": "https://assets-ri.extranet.deutschebahn.com/regio_suedost/2026-12-31/c43f6536-7a53-4374-bfd5-ec978ad8fd6fst%25C3%25B6rungskarte_20261231-062813.png",
-          "info": "",
-          "alt": "Störungskarte 31.12.2026 06:28:13",
-          "openInNewTab": true
-        }
-      ],
-      "downloads": [],
-      "links": [],
-      "properties": [
-        "REGIONAL"
-      ],
-      "states": [
-        "ST"
-      ],
-      "lines": [
-        {
-          "name": "RB 35",
-          "filterName": "RB 35",
-          "property": "REGIONAL"
-        }
-      ],
-      "lastModified": "31.12.2026 06:36",
-      "expand": false,
-      "topDisruption": false,
-      "detailPageRel": "nofollow",
-      "detailPagePath": "/service/fahrplaene/ad2e75e9-e9ee-4a17-8418-8565cc4c5aa4",
-      "magnoliaPath": "/aktuell/suedost/additional_service_other_cause"
-    },
-    {
       "id": "cf6ced73-b218-4f37-8329-040e5a02e5a2",
       "disruptionId": "1383bca1-89f3-4e2e-b391-b4ee55497ffd",
       "author": "S_BAHN_MUC",
@@ -3809,120 +3793,6 @@
       "topDisruption": false,
       "detailPagePath": "/service/fahrplaene/b225f9d8-5087-41e5-b266-56cf6e0178b4",
       "magnoliaPath": "/aktuell/other_effect_unknown_cause"
-    },
-    {
-      "id": "edc0a228-f709-4a7d-9e89-bd8b9f4cbb26",
-      "disruptionId": "4056518b-8328-4cf2-b8a2-aa4588f67e79",
-      "author": "REGIO_NW",
-      "cause": {
-        "category": "construction",
-        "label": "Bauarbeiten"
-      },
-      "headline": "Informationen zu Baustellen und Störungen in NRW finden Sie unter\nwww.zuginfo.nrw",
-      "summary": " ",
-      "text": "<p><strong>Alle Informationen zu Baustellen und Störungen der Eisenbahnverkehrsunternehmen in NRW finden Sie auf der Webseite www.zuginfo.nrw</strong></p>",
-      "durationBegin": "23.10.2026",
-      "durationEnd": "31.12.2026",
-      "mapHref": "https://karte.bahn.de/detail/4056518b-8328-4cf2-b8a2-aa4588f67e79",
-      "images": [],
-      "downloads": [],
-      "links": [
-        {
-          "href": "https://zuginfo.nrw",
-          "label": "Webseite zuginfo.nrw",
-          "info": "",
-          "openInNewTab": true
-        }
-      ],
-      "properties": [
-        "SBAHN",
-        "REGIONAL"
-      ],
-      "states": [
-        "NW"
-      ],
-      "lines": [
-        {
-          "name": "RB 25",
-          "filterName": "RB 25 Köln",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 26",
-          "filterName": "RB 26 Köln",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 27",
-          "filterName": "RB 27",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 32",
-          "filterName": "RB 32 Rhein-Ruhr",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 33",
-          "filterName": "RB 33",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 38",
-          "filterName": "RB 38",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RB 53",
-          "filterName": "RB 53",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 10",
-          "filterName": "RE 10",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 12",
-          "filterName": "RE 12 Köln",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 2",
-          "filterName": "RE 2",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 34",
-          "filterName": "RE 34",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "RE 57",
-          "filterName": "RE 57",
-          "property": "REGIONAL"
-        },
-        {
-          "name": "S 2",
-          "filterName": "S 2 Rhein-Ruhr",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 5",
-          "filterName": "S 5",
-          "property": "SBAHN"
-        },
-        {
-          "name": "S 68",
-          "filterName": "S 68",
-          "property": "SBAHN"
-        }
-      ],
-      "lastModified": "23.10.2026 09:54",
-      "expand": false,
-      "topDisruption": false,
-      "detailPagePath": "/service/fahrplaene/edc0a228-f709-4a7d-9e89-bd8b9f4cbb26",
-      "magnoliaPath": "/aktuell/nrw/other_effect_construction0"
     },
     {
       "id": "4e2aae8f-7674-4845-9157-77c87b6a7131",
